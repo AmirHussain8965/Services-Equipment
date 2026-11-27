@@ -1,0 +1,1050 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- Character Set & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title data-i18n="gov_page_title">Corporate Governance | Service Equipment Co.</title>
+    <meta name="description"
+        content="SEC's governance practices support ethical leadership, clear accountability and the long-term interests of shareholders and stakeholders.">
+    <meta name="keywords"
+        content="Corporate Governance, SEC leadership, board of directors, executive management, meeting minutes, governance policies Saudi Arabia">
+    <meta name="author" content="Service Equipment Co.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Corporate Governance | Service Equipment Co.">
+    <meta property="og:description"
+        content="SEC's governance practices support ethical leadership, clear accountability and the long-term interests of shareholders and stakeholders.">
+    <meta property="og:image" content="assets/imgs/hero-bg.jpg">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Corporate Governance | Service Equipment Co.">
+    <meta name="twitter:description"
+        content="SEC's governance practices support ethical leadership, clear accountability and the long-term interests of shareholders and stakeholders.">
+    <meta name="twitter:image" content="assets/imgs/hero-bg.jpg">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/imgs/Favicon.svg" type="image/svg+xml">
+
+    <!-- Bootstrap 5.2.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================================================
+       Header Navigation Bar
+       ========================================================================== -->
+    <header class="header_section" id="header_section" data-aos="fade-down" data-aos-duration="800">
+        <div class="container header_container">
+            <div class="header_inner_row">
+
+                <!-- Brand Logo (Left in LTR / Right in RTL) -->
+                <div class="brand_col">
+                    <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                        <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                            alt="Service Equipment Co. Logo" class="brand_logo_img">
+                    </a>
+                </div>
+
+                <!-- Center Floating Navigation Island -->
+                <div class="nav_island_wrapper d-none d-lg-flex">
+                    <nav class="nav_island" aria-label="Main Navigation">
+                        <ul class="nav_menu_list">
+                            <li class="nav_menu_item">
+                                <a href="index.html" class="nav_menu_link" data-i18n="nav_home">Home</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="about.html" class="nav_menu_link" data-i18n="nav_about">About</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="products.html" class="nav_menu_link" data-i18n="nav_products">Products</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="services.html" class="nav_menu_link" data-i18n="nav_services">Services</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="clients.html" class="nav_menu_link" data-i18n="nav_clients">Clients</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="brands.html" class="nav_menu_link" data-i18n="nav_brands">Brands</a>
+                            </li>
+                            <li class="nav_menu_item nav_dropdown_item">
+                                <a href="investor-relations.html" class="nav_menu_link active nav_dropdown_toggle"><span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i></a>
+                                <ul class="nav_dropdown_menu">
+                                    <li><a href="investor-relations.html" class="nav_dropdown_link" data-i18n="nav_investors">Investor Relations</a></li>
+                                    <li><a href="company-overview.html" class="nav_dropdown_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                                    <li><a href="financial-information.html" class="nav_dropdown_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                                    <li><a href="corporate-governance.html" class="nav_dropdown_link active" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="index.html#contact" class="nav_menu_link" data-i18n="nav_contact">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Right Action Buttons (Search & Dual Language Switcher) -->
+                <div class="actions_col">
+                    <!-- Search Trigger Button -->
+                    <button type="button" class="action_btn_icon" id="searchTriggerBtn" aria-label="Search"
+                        data-i18n-attr="aria-label:search_aria" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Language Switcher Button -->
+                    <button type="button" class="action_btn_pill" id="langToggleBtn" aria-label="Change Language">
+                        <i class="bi bi-globe"></i>
+                        <span class="lang_switch_text" data-i18n="lang_code">EN</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggler (Hamburger) -->
+                    <button class="navbar_toggler_btn d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileNavOffcanvas" aria-controls="mobileNavOffcanvas"
+                        aria-label="Toggle navigation">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Offcanvas Menu (Clean Slide-in Navigation for Smartphones & Tablets) -->
+    <div class="offcanvas offcanvas_custom offcanvas-start" tabindex="-1" id="mobileNavOffcanvas"
+        aria-labelledby="mobileNavLabel">
+        <div class="offcanvas-header mobile_nav_header">
+            <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                    alt="Service Equipment Co. Logo" class="brand_logo_img">
+            </a>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body mobile_nav_body">
+            <ul class="mobile_nav_list">
+                <li class="mobile_nav_item">
+                    <a href="index.html" class="mobile_nav_link" data-i18n="nav_home">Home</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="about.html" class="mobile_nav_link" data-i18n="nav_about">About</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="products.html" class="mobile_nav_link" data-i18n="nav_products">Products</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="services.html" class="mobile_nav_link" data-i18n="nav_services">Services</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="clients.html" class="mobile_nav_link" data-i18n="nav_clients">Clients</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="brands.html" class="mobile_nav_link" data-i18n="nav_brands">Brands</a>
+                </li>
+                <li class="mobile_nav_item mobile_dropdown_item">
+                    <a href="javascript:void(0)" class="mobile_nav_link mobile_dropdown_toggle d-flex justify-content-between align-items-center active" data-bs-toggle="collapse" data-bs-target="#mobileIrMenu" aria-expanded="true">
+                        <span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <div class="collapse show" id="mobileIrMenu">
+                        <ul class="mobile_sub_list">
+                            <li><a href="investor-relations.html" class="mobile_sub_link" data-i18n="nav_investors">Investor Relations</a></li>
+                            <li><a href="company-overview.html" class="mobile_sub_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                            <li><a href="financial-information.html" class="mobile_sub_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                            <li><a href="corporate-governance.html" class="mobile_sub_link active" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="index.html#contact" class="mobile_nav_link" data-i18n="nav_contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       1. Hero Section: Corporate Governance
+       ========================================================================== -->
+    <div class="heroside_padding">
+        <section class="gov_hero_section" id="hero_section">
+            <div class="gov_hero_overlay"></div>
+            <div class="container">
+                <div class="gov_hero_container">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-8" data-aos="fade-right" data-aos-duration="1000">
+                            <!-- Pill Badge -->
+                            <div class="gov_hero_badge" data-i18n="gov_hero_badge">Corporate Governance</div>
+
+                            <!-- Main H1 Title -->
+                            <h1 class="gov_hero_title">
+                                <span data-i18n="gov_hero_title_p1">Corporate</span> <span class="highlight_text"
+                                    data-i18n="gov_hero_title_highlight">Governance</span>
+                            </h1>
+
+                            <!-- Description -->
+                            <p class="gov_hero_desc" data-i18n="gov_hero_desc">
+                                SEC's governance practices support ethical leadership, clear accountability and the
+                                long-term interests of shareholders and stakeholders.
+                            </p>
+
+                            <!-- CTA Buttons -->
+                            <div class="gov_hero_btns">
+                                <a href="index.html#contact" class="btn_primary_custom" data-i18n="gov_hero_btn_quote">
+                                    REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                                </a>
+                                <a href="index.html#contact" class="btn_outline_custom"
+                                    data-i18n="gov_hero_btn_contact">
+                                    CONTACT US <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================================================================
+       2. Leadership Section (Board of Directors & Executive Management)
+       ========================================================================== -->
+    <section class="gov_leader_section" id="leadership">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="gov_section_header" data-aos="fade-up" data-aos-duration="700">
+                <div class="gov_badge_pill" data-i18n="gov_leader_badge">LEADERSHIP</div>
+                <h2 class="gov_section_title">
+                    <span data-i18n="gov_leader_title_p1">Board of Directors & Executive</span> <span
+                        class="highlight_text" data-i18n="gov_leader_title_highlight">Management</span>
+                </h2>
+                <p class="gov_section_desc" data-i18n="gov_leader_desc">
+                    Experienced leaders combining industry knowledge, independent oversight and a shared commitment to
+                    sustainable growth.
+                </p>
+            </div>
+
+            <!-- 10 Leaders in 5x2 Grid -->
+            <div class="gov_leaders_grid">
+                <!-- Leader 1 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader1_initials">AR</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_board">BOARD OF DIRECTORS</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader1_name">Eng. Abdullah Al Rashid</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader1_role">Chairman of the Board</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader1_bio">
+                        Provides strategic leadership and oversight of long-term value creation.
+                    </p>
+                </div>
+
+                <!-- Leader 2 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader2_initials">KO</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_board">BOARD OF DIRECTORS</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader2_name">Mr. Khalid Al Otaibi</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader2_role">Vice Chairman</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader2_bio">
+                        Supports board effectiveness and investment strategy.
+                    </p>
+                </div>
+
+                <!-- Leader 3 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader3_initials">NS</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_board">BOARD OF DIRECTORS</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader3_name">Ms. Noura Al Saud</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader3_role">Independent Director</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader3_bio">
+                        Brings expertise in finance, governance and capital markets.
+                    </p>
+                </div>
+
+                <!-- Leader 4 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader4_initials">FH</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_board">BOARD OF DIRECTORS</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader4_name">Dr. Fahad Al Harbi</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader4_role">Independent Director</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader4_bio">
+                        Advises on industrial development, risk and sustainability.
+                    </p>
+                </div>
+
+                <!-- Leader 5 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader5_initials">SQ</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_board">BOARD OF DIRECTORS</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader5_name">Mr. Sami Al Qahtani</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader5_role">Board Member</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader5_bio">
+                        Contributes commercial and operational experience across Saudi Industry.
+                    </p>
+                </div>
+
+                <!-- Leader 6 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader6_initials">RM</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_board">BOARD OF DIRECTORS</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader6_name">Ms. Reem Al Mansour</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader6_role">Board Member</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader6_bio">
+                        Provides expertise in people, transformation and organizational strategy.
+                    </p>
+                </div>
+
+                <!-- Leader 7 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader7_initials">MN</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_exec">EXECUTIVE MANAGEMENT</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader7_name">Eng. Majed Al Nasser</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader7_role">Chief Executive Officer</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader7_bio">
+                        Leads SEC's growth strategy and integrated operating model.
+                    </p>
+                </div>
+
+                <!-- Leader 8 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader8_initials">OZ</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_exec">EXECUTIVE MANAGEMENT</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader8_name">Mr. Omar Al Zahrani</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader8_role">Chief Financial Officer</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader8_bio">
+                        Leads finance, planning, treasury and investor reporting.
+                    </p>
+                </div>
+
+                <!-- Leader 9 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="450">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader9_initials">SM</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_exec">EXECUTIVE MANAGEMENT</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader9_name">Eng. Sara Al Mutairi</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader9_role">Chief Operating Officer</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader9_bio">
+                        Oversees service operations, quality and lifecycle support.
+                    </p>
+                </div>
+
+                <!-- Leader 10 -->
+                <div class="gov_leader_card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="gov_leader_avatar" data-i18n="gov_leader10_initials">YD</div>
+                    <span class="gov_leader_cat" data-i18n="gov_cat_exec">EXECUTIVE MANAGEMENT</span>
+                    <h3 class="gov_leader_name" data-i18n="gov_leader10_name">Mr. Yasser Al Dossari</h3>
+                    <div class="gov_leader_role" data-i18n="gov_leader10_role">Chief Commercial Officer</div>
+                    <p class="gov_leader_bio" data-i18n="gov_leader10_bio">
+                        Leads market development, partnerships and customer growth.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       3. Ethics & Shareholders' Rights Section
+       ========================================================================== -->
+    <section class="gov_ethics_section" id="ethics">
+        <div class="container">
+            <!-- Block 1: Ethics -->
+            <div class="gov_doc_block" data-aos="fade-up" data-aos-duration="700">
+                <div class="gov_doc_content">
+                    <div class="gov_badge_pill" data-i18n="gov_ethics_badge">ETHICS</div>
+                    <h3 class="gov_section_title">
+                        <span data-i18n="gov_ethics_title_p1">Code of Conduct & Business</span> <span
+                            class="highlight_text" data-i18n="gov_ethics_title_highlight">Ethics</span>
+                    </h3>
+                    <p class="gov_section_desc" data-i18n="gov_ethics_desc">
+                        Our code defines the standards of integrity, accountability, confidentiality and professional
+                        conduct expected across SEC and its business relationships.
+                    </p>
+                </div>
+                <div class="gov_doc_actions">
+                    <div class="gov_doc_filename" data-i18n="gov_ethics_file">SEC Code of Conduct & Business Ethics.pdf
+                    </div>
+                    <a href="#" class="btn_doc_download" data-i18n="gov_btn_download_doc" download>
+                        Download Document <i class="bi bi-download"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Block 2: Shareholders' Rights -->
+            <div class="gov_doc_block" data-aos="fade-up" data-aos-duration="700" data-aos-delay="100">
+                <div class="gov_doc_content">
+                    <div class="gov_badge_pill" data-i18n="gov_rights_badge">SHAREHOLDERS' RIGHTS</div>
+                    <h3 class="gov_section_title">
+                        <span data-i18n="gov_rights_title_p1">Articles of</span> <span class="highlight_text"
+                            data-i18n="gov_rights_title_highlight">Association</span>
+                    </h3>
+                    <p class="gov_section_desc" data-i18n="gov_rights_desc">
+                        SEC safeguards shareholders' rights to equitable treatment, transparent information,
+                        participation and voting in General Assembly meetings, and access to company documents.
+                    </p>
+                </div>
+                <div class="gov_doc_actions">
+                    <div class="gov_doc_filename" data-i18n="gov_rights_file">SEC Articles of Association.pdf</div>
+                    <a href="#" class="btn_doc_download" data-i18n="gov_btn_download_doc" download>
+                        Download Document <i class="bi bi-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       4. Meeting Minutes Section (Table)
+       ========================================================================== -->
+    <section class="gov_minutes_section" id="minutes">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="gov_section_header" data-aos="fade-up" data-aos-duration="700">
+                <div class="gov_badge_pill" data-i18n="gov_minutes_badge">GENERAL ASSEMBLY</div>
+                <h2 class="gov_section_title">
+                    <span data-i18n="gov_minutes_title_p1">Meeting</span> <span class="highlight_text"
+                        data-i18n="gov_minutes_title_highlight">Minutes</span>
+                </h2>
+                <p class="gov_section_desc" data-i18n="gov_minutes_desc">
+                    Minutes of Ordinary and Extraordinary General Assembly meetings.
+                </p>
+            </div>
+
+            <!-- Table Card -->
+            <div class="gov_table_card" data-aos="fade-up" data-aos-delay="100">
+                <div class="table-responsive">
+                    <table class="gov_minutes_table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="gov_th_date">DATE</th>
+                                <th data-i18n="gov_th_type">MEETING TYPE</th>
+                                <th data-i18n="gov_th_file">MOM FILE</th>
+                                <th class="text-end" data-i18n="gov_th_action">ACTION</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Row 1 -->
+                            <tr>
+                                <td class="td_date" data-i18n="gov_mom1_date">03 Jun 2026</td>
+                                <td class="td_type" data-i18n="gov_mom1_type">Ordinary General Assembly</td>
+                                <td class="td_file" data-i18n="gov_mom1_file">MOM-OGA-2026.pdf</td>
+                                <td class="td_action text-end">
+                                    <a href="#" data-i18n="gov_btn_download_simple" download>Download</a>
+                                </td>
+                            </tr>
+                            <!-- Row 2 -->
+                            <tr>
+                                <td class="td_date" data-i18n="gov_mom2_date">19 Nov 2025</td>
+                                <td class="td_type" data-i18n="gov_mom2_type">Extraordinary General Assembly</td>
+                                <td class="td_file" data-i18n="gov_mom2_file">MOM-EGA-2025.pdf</td>
+                                <td class="td_action text-end">
+                                    <a href="#" data-i18n="gov_btn_download_simple" download>Download</a>
+                                </td>
+                            </tr>
+                            <!-- Row 3 -->
+                            <tr>
+                                <td class="td_date" data-i18n="gov_mom3_date">22 May 2025</td>
+                                <td class="td_type" data-i18n="gov_mom3_type">Ordinary General Assembly</td>
+                                <td class="td_file" data-i18n="gov_mom3_file">MOM-OGA-2025.pdf</td>
+                                <td class="td_action text-end">
+                                    <a href="#" data-i18n="gov_btn_download_simple" download>Download</a>
+                                </td>
+                            </tr>
+                            <!-- Row 4 -->
+                            <tr>
+                                <td class="td_date" data-i18n="gov_mom4_date">16 May 2024</td>
+                                <td class="td_type" data-i18n="gov_mom4_type">Ordinary General Assembly</td>
+                                <td class="td_file" data-i18n="gov_mom4_file">MOM-OGA-2024.pdf</td>
+                                <td class="td_action text-end">
+                                    <a href="#" data-i18n="gov_btn_download_simple" download>Download</a>
+                                </td>
+                            </tr>
+                            <!-- Row 5 -->
+                            <tr>
+                                <td class="td_date" data-i18n="gov_mom5_date">07 Dec 2023</td>
+                                <td class="td_type" data-i18n="gov_mom5_type">Extraordinary General Assembly</td>
+                                <td class="td_file" data-i18n="gov_mom5_file">MOM-EGA-2023.pdf</td>
+                                <td class="td_action text-end">
+                                    <a href="#" data-i18n="gov_btn_download_simple" download>Download</a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. Policies & Procedures Section
+       ========================================================================== -->
+    <section class="gov_policies_section" id="policies">
+        <div class="container">
+            <!-- Header with Title & Document Count -->
+            <div class="gov_policies_header_wrap" data-aos="fade-up" data-aos-duration="700">
+                <div>
+                    <div class="gov_badge_pill" data-i18n="gov_policies_badge">POLICIES & PROCEDURES</div>
+                    <h2 class="gov_section_title mb-0" data-i18n="gov_policies_title">
+                        Governance Regulations, Policies & Procedures
+                    </h2>
+                </div>
+                <div class="gov_policies_count" data-i18n="gov_policies_count">10 DOCUMENTS</div>
+            </div>
+
+            <!-- 10 Document Items -->
+            <div class="gov_policies_list" data-aos="fade-up" data-aos-delay="100">
+                <!-- Doc 1 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc1_title">Corporate Governance Regulations</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc1_meta">Governance policy 01 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 2 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc2_title">Board Charter</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc2_meta">Governance policy 02 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 3 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc3_title">Audit Committee Charter</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc3_meta">Governance policy 03 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 4 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc4_title">Nomination & Remuneration Committee
+                            Charter</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc4_meta">Governance policy 04 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 5 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc5_title">Risk Management Policy</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc5_meta">Governance policy 05 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 6 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc6_title">Disclosure & Transparency Policy</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc6_meta">Governance policy 06 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 7 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc7_title">Conflict of Interest Policy</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc7_meta">Governance policy 07 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 8 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc8_title">Related Party Transactions Policy</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc8_meta">Governance policy 08 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 9 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc9_title">Whistleblowing Policy</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc9_meta">Governance policy 09 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- Doc 10 -->
+                <div class="gov_policy_row">
+                    <div class="gov_policy_icon">
+                        <i class="bi bi-box-arrow-up"></i>
+                    </div>
+                    <div class="gov_policy_info">
+                        <div class="gov_policy_name" data-i18n="gov_doc10_title">Dividend Distribution Policy</div>
+                        <p class="gov_policy_sub" data-i18n="gov_doc10_meta">Governance policy 10 · Current approved
+                            version</p>
+                    </div>
+                    <a href="#" class="gov_policy_btn" data-i18n="fin_btn_download" download>
+                        Download <i class="bi bi-download"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       6. LET'S WORK TOGETHER (CTA Section)
+       ========================================================================== -->
+    <section class="cta_work_section" id="contact_cta">
+        <div class="cta_bg_overlay"></div>
+        <div class="container cta_container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-lg-8 cta_content_col" data-aos="fade-up" data-aos-duration="850">
+                    <!-- Tagline -->
+                    <span class="cta_tagline" data-i18n="cta_tagline">LET'S WORK TOGETHER</span>
+
+                    <!-- Main Heading -->
+                    <h2 class="cta_main_title" data-i18n="cta_title">
+                        Ready to Find the<br><span class="highlight_text">Right Solution?</span>
+                    </h2>
+
+                    <!-- Subtitle Paragraph -->
+                    <p class="cta_sub_desc" data-i18n="cta_desc">
+                        Talk to our team about your equipment, service or project requirements.
+                    </p>
+
+                    <!-- CTA Button Group -->
+                    <div class="cta_buttons_wrap d-flex justify-content-center align-items-center flex-wrap gap-3">
+                        <a href="index.html#contact" class="btn_cta_primary" data-i18n="cta_btn_quote">
+                            REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="index.html#contact" class="btn_cta_secondary" data-i18n="cta_btn_contact">
+                            CONTACT US <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       7. Standard Footer Across All Pages
+       ========================================================================== -->
+    <footer class="footer_section" id="contact">
+        <!-- Tier 1: Main Navigation & Links Grid -->
+        <div class="footer_links_tier">
+            <div class="container footer_container">
+                <div class="row g-4 g-lg-5 footer_links_row">
+                    <!-- Column 1: Main Pages -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="50">
+                        <h4 class="footer_col_title" data-i18n="footer_col_main">MAIN PAGES</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="index.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_home">Home</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="about.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_about">About Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="services.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_services">Services</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="products.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_products">Products</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#projects" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_projects">Projects</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="clients.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_clients">Our Clients</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="brands.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_brands">Brands</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#contact" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_contact">Contact Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Investor Relations & Corporate -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_investors">INVESTOR RELATIONS</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_investors">Investor Relations</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="company-overview.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_overview">Company Overview</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="financial-information.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_financial">Financial Information</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="corporate-governance.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_ir_governance">Corporate Governance</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html#announcements" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_tadawul">Tadawul Announcements</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_corporate">CORPORATE</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_careers">Careers</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_news">News</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_blog">Blog</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Equipment & Technical Links -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="150">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_resources">RESOURCES</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="product-listing.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_prod_search">Product
+                                            Search</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_quote">Request a
+                                            Quote</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_catalogues">Download
+                                            Catalogues</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text"
+                                            data-i18n="footer_link_datasheets">Datasheets</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_legal">LEGAL</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_privacy">Privacy & PDPL
+                                            Policy</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_terms">Terms &
+                                            Conditions</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Contact -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="200">
+                        <h4 class="footer_col_title" data-i18n="footer_col_contact">CONTACT</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_email">info@serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="https://serviceequipment.com.sa" target="_blank" rel="noopener"
+                                    class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_website">serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 2: Blue Information Bar -->
+        <div class="footer_info_tier">
+            <div class="container footer_info_container">
+                <div class="row align-items-center gy-4 footer_info_row">
+                    <!-- Brand summary (Left) -->
+                    <div class="col-12 col-lg-4 footer_brand_summary_col">
+                        <div class="footer_brand_logo_wrap mb-2">
+                            <img src="assets/imgs/Logo.png"
+                                onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                                alt="Service Equipment Co." class="footer_logo_img">
+                        </div>
+                        <p class="footer_brand_desc" data-i18n="footer_brand_desc">
+                            Advanced equipment, integrated solutions and reliable support for businesses across Saudi
+                            Arabia.
+                        </p>
+                    </div>
+
+                    <!-- Metadata Grid (Right) -->
+                    <div class="col-12 col-lg-8 footer_meta_grid_col">
+                        <div class="row g-3 g-md-0 footer_meta_row">
+                            <!-- Info 1: Contact -->
+                            <div class="col-12 col-md-3 footer_meta_item">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_contact">CONTACT</h5>
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_meta_link"
+                                    data-i18n="footer_email">
+                                    info@serviceequipment.com.sa
+                                </a>
+                            </div>
+
+                            <!-- Info 2: Head Office -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_office">HEAD OFFICE</h5>
+                                <p class="footer_meta_text" data-i18n="footer_office_address">
+                                    Jeddah, Al Sulaymaniyah, King Abdullah Road
+                                </p>
+                            </div>
+
+                            <!-- Info 3: Locations -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_locations">LOCATIONS</h5>
+                                <ul class="footer_locations_list">
+                                    <li data-i18n="footer_loc_jeddah">&bull; Jeddah</li>
+                                    <li data-i18n="footer_loc_dammam">&bull; Dammam</li>
+                                    <li data-i18n="footer_loc_riyadh">&bull; Riyadh</li>
+                                </ul>
+                            </div>
+
+                            <!-- Info 4: Working Hours -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_hours">WORKING HOURS</h5>
+                                <p class="footer_meta_text" data-i18n="footer_hours_val">
+                                    Sun-Thu: 8:00am-5:00pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 3: Bottom Copyright & Legal Bar -->
+        <div class="footer_bottom_tier">
+            <div class="container footer_bottom_container">
+                <div class="row align-items-center gy-3 footer_bottom_row">
+                    <div class="col-12 col-md-5 footer_bottom_col footer_copy_col">
+                        <p class="footer_copyright_text" data-i18n="footer_copyright">
+                            &copy; 2026 Service Equipment Co. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4 footer_bottom_col text-md-center footer_legal_col">
+                        <div class="footer_bottom_legal_wrap">
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_privacy">Privacy Policy</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_terms">Terms & Conditions</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_pdpl">PDPL</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 footer_bottom_col text-md-end footer_lang_col">
+                        <button type="button" class="footer_lang_btn" id="footerLangBtn" data-i18n="footer_lang_label">
+                            EN | العربية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal Component -->
+    <div class="modal fade modal_custom" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal_content_custom">
+                <div class="modal-header modal_header_custom border-0">
+                    <h5 class="modal-title" id="searchModalLabel" data-i18n="search_aria">Search</h5>
+                    <button type="button" class="btn_close_custom" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <div class="modal-body modal_body_custom">
+                    <form class="search_form" onsubmit="event.preventDefault();">
+                        <div class="search_input_wrap">
+                            <i class="bi bi-search search_form_icon"></i>
+                            <input type="search" class="search_input_field"
+                                placeholder="Search products, equipment, solutions..." aria-label="Search site content">
+                            <button type="submit" class="search_submit_btn">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back_to_top_btn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.2.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+        </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Language Translation Script -->
+    <script src="assets/js/language.js"></script>
+
+    <!-- Custom Main Script -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

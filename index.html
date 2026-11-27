@@ -1,0 +1,1554 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- Character Set & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title data-i18n="page_title">Service Equipment Co. - Advanced Equipment & Integrated Solutions</title>
+    <meta name="description"
+        content="Delivering high-quality garage equipment, fuel station systems, and technical solutions backed by specialized services and dependable after-sales support.">
+    <meta name="keywords"
+        content="Service Equipment Co, garage equipment, fuel station systems, technical solutions, automotive maintenance, after-sales support">
+    <meta name="author" content="Service Equipment Co.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Service Equipment Co. - Advanced Equipment & Integrated Solutions">
+    <meta property="og:description"
+        content="High-quality garage equipment, fuel station systems, and technical solutions backed by specialized services.">
+    <meta property="og:image" content="assets/imgs/Hero_bg.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Service Equipment Co.">
+    <meta name="twitter:description"
+        content="High-quality garage equipment, fuel station systems, and dependable technical solutions.">
+    <meta name="twitter:image" content="assets/imgs/Hero_bg.png">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/imgs/Favicon.svg" type="image/svg+xml">
+
+    <!-- Bootstrap 5.2.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="header_section" id="header_section" data-aos="fade-down" data-aos-duration="800">
+        <div class="container header_container">
+            <div class="header_inner_row">
+
+                <!-- Brand Logo (Left in LTR / Right in RTL) -->
+                <div class="brand_col">
+                    <a href="#" class="brand_link" aria-label="Service Equipment Co. Home">
+                        <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                            alt="Service Equipment Co. Logo" class="brand_logo_img">
+                    </a>
+                </div>
+
+                <!-- Center Floating Navigation Island -->
+                <div class="nav_island_wrapper d-none d-lg-flex">
+                    <nav class="nav_island" aria-label="Main Navigation">
+                        <ul class="nav_menu_list">
+                            <li class="nav_menu_item">
+                                <a href="#hero_section" class="nav_menu_link active" data-i18n="nav_home">Home</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="about.html" class="nav_menu_link" data-i18n="nav_about">About</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="services.html" class="nav_menu_link" data-i18n="nav_services">Services</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="products.html" class="nav_menu_link" data-i18n="nav_products">Products</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="#clients" class="nav_menu_link" data-i18n="nav_clients">Clients</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="brands.html" class="nav_menu_link" data-i18n="nav_brands">Brands</a>
+                            </li>
+                            <li class="nav_menu_item nav_dropdown_item">
+                                <a href="investor-relations.html" class="nav_menu_link nav_dropdown_toggle"><span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i></a>
+                                <ul class="nav_dropdown_menu">
+                                    <li><a href="investor-relations.html" class="nav_dropdown_link" data-i18n="nav_investors">Investor Relations</a></li>
+                                    <li><a href="company-overview.html" class="nav_dropdown_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                                    <li><a href="financial-information.html" class="nav_dropdown_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                                    <li><a href="corporate-governance.html" class="nav_dropdown_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="#contact" class="nav_menu_link" data-i18n="nav_contact">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Right Action Buttons (Search & Dual Language Switcher) -->
+                <div class="actions_col">
+                    <!-- Search Trigger Button -->
+                    <button type="button" class="action_btn_icon" id="searchTriggerBtn" aria-label="Search"
+                        data-i18n-attr="aria-label:search_aria" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Language Switcher Button -->
+                    <button type="button" class="action_btn_pill" id="langToggleBtn" aria-label="Change Language">
+                        <i class="bi bi-globe"></i>
+                        <span class="lang_switch_text" data-i18n="lang_code">EN</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggler (Hamburger) -->
+                    <button class="navbar_toggler_btn d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileNavOffcanvas" aria-controls="mobileNavOffcanvas"
+                        aria-label="Toggle navigation">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Offcanvas Menu (Clean Slide-in Navigation for Smartphones & Tablets) -->
+    <div class="offcanvas offcanvas_custom offcanvas-start" tabindex="-1" id="mobileNavOffcanvas"
+        aria-labelledby="mobileNavLabel">
+        <div class="offcanvas-header offcanvas_header_custom">
+            <h5 class="offcanvas-title" id="mobileNavLabel">
+                <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                    alt="Service Equipment Co." class="brand_logo_img">
+            </h5>
+            <button type="button" class="btn_close_custom" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body offcanvas_body_custom">
+            <ul class="mobile_nav_list">
+                <li class="mobile_nav_item">
+                    <a href="#hero_section" class="mobile_nav_link active" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_home">Home</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="about.html" class="mobile_nav_link" data-bs-dismiss="offcanvas" data-i18n="nav_about">About</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="services.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_services">Services</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="products.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_products">Products</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="#clients" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_clients">Clients</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="brands.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_brands">Brands</a>
+                </li>
+                <li class="mobile_nav_item mobile_dropdown_item">
+                    <a href="javascript:void(0)" class="mobile_nav_link mobile_dropdown_toggle d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#mobileIrMenu" aria-expanded="false">
+                        <span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <div class="collapse " id="mobileIrMenu">
+                        <ul class="mobile_sub_list">
+                            <li><a href="investor-relations.html" class="mobile_sub_link" data-i18n="nav_investors">Investor Relations</a></li>
+                            <li><a href="company-overview.html" class="mobile_sub_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                            <li><a href="financial-information.html" class="mobile_sub_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                            <li><a href="corporate-governance.html" class="mobile_sub_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="#contact" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Search Modal Component -->
+    <div class="modal fade modal_custom" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal_content_custom">
+                <div class="modal-header modal_header_custom border-0">
+                    <h5 class="modal-title" id="searchModalLabel" data-i18n="search_aria">Search</h5>
+                    <button type="button" class="btn_close_custom" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <div class="modal-body modal_body_custom">
+                    <form class="search_form" onsubmit="event.preventDefault();">
+                        <div class="search_input_wrap">
+                            <i class="bi bi-search search_form_icon"></i>
+                            <input type="search" class="search_input_field"
+                                placeholder="Search products, equipment, solutions..." aria-label="Search site content">
+                            <button type="submit" class="search_submit_btn">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content Area -->
+    <main>
+
+        <!-- Hero Section -->
+        <div class="heroside_padding">
+            <section class="hero_section" id="hero_section">
+                <div class="hero_overlay_backdrop"></div>
+                <div class="container hero_container">
+                    <div class="row align_items_center hero_main_row gy-5">
+
+                        <!-- Hero Content Column (Left in LTR / Right in RTL) -->
+                        <div class="col-12 col-lg-7 col-xl-7 hero_content_col">
+                            <div class="hero_text_wrapper">
+
+                                <!-- Company Badge / Category Pill -->
+                                <div class="hero_badge_wrap" data-aos="fade-up" data-aos-duration="600"
+                                    data-aos-delay="100">
+                                    <span class="hero_pill_badge" data-i18n="hero_badge">
+                                        SERVICE EQUIPMENT CO.
+                                    </span>
+                                </div>
+
+                                <!-- Main Headline -->
+                                <h1 class="hero_main_title" data-aos="fade-up" data-aos-duration="800"
+                                    data-aos-delay="200" data-i18n="hero_title">
+                                    Advanced Equipment.<br>
+                                    Integrated <span class="highlight_text">Solutions.</span><br>
+                                    Reliable Support.
+                                </h1>
+
+                                <!-- Descriptive Subtitle Paragraph -->
+                                <p class="hero_subtitle_desc" data-aos="fade-up" data-aos-duration="800"
+                                    data-aos-delay="300" data-i18n="hero_desc">
+                                    Delivering high-quality garage equipment, fuel station systems, and technical
+                                    solutions
+                                    backed by specialized services and dependable after-sales support.
+                                </p>
+
+                                <!-- Call-To-Action Button Group -->
+                                <div class="hero_action_group" data-aos="fade-up" data-aos-duration="800"
+                                    data-aos-delay="400">
+                                    <a href="#products" class="btn_primary_custom" data-i18n="hero_btn_products">
+                                        EXPLORE OUR PRODUCTS <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                    <a href="#services" class="btn_outline_custom" data-i18n="hero_btn_services">
+                                        OUR SERVICES <i class="bi bi-arrow-right"></i>
+                                    </a>
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <!-- Hero Floating Preview Card Column (Right in LTR / Left in RTL) -->
+                        <div class="col-12 col-lg-5 col-xl-5 hero_visual_col">
+                            <div class="hero_card_anchor">
+
+                                <!-- Indicator Label with Arrow -->
+                                <div class="hero_card_indicator" data-aos="fade-down" data-aos-duration="700"
+                                    data-aos-delay="350">
+                                    <p class="indicator_label_text" data-i18n="hero_card_tag">
+                                        <span class="label_highlight">Expertise</span> Behind Every Solution &darr;
+                                    </p>
+                                </div>
+
+                                <!-- Floating Glassmorphic Card Container -->
+                                <div class="hero_floating_card" data-aos="fade-up" data-aos-duration="900"
+                                    data-aos-delay="450">
+                                    <div class="floating_card_frame">
+                                        <img src="assets/imgs/hero_preview.png"
+                                            onerror="this.src='assets/imgs/hero_preview.png'"
+                                            alt="Professional technical support team" class="floating_card_img"
+                                            data-i18n-attr="alt:hero_card_alt">
+                                        <div class="card_glass_glow"></div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </section>
+        </div>
+        <!-- Brands Section -->
+        <section class="brands_section" id="brands_section">
+            <div class="container brands_container">
+                <div class="row justify-content-center brands_header_row">
+                    <div class="col-12 text-center brands_title_col" data-aos="fade-up" data-aos-duration="600">
+                        <h2 class="brands_section_title" data-i18n="brands_title">
+                            LEADING BRANDS. TRUSTED EQUIPMENT.
+                        </h2>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Infinite Animated Brand Marquee -->
+            <div class="brands_marquee_wrapper" data-aos="fade-up" data-aos-duration="700" data-aos-delay="150">
+                <div class="brands_track">
+                    <!-- Brand Group 1 -->
+                    <div class="brands_group">
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand1.png" alt="Petronas" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand2.png" alt="Aljomaih Automotive" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand3.png" alt="APICO" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand4.png" alt="NajeebAuto" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand5.png" alt="APLG" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand6.png" alt="Samara" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand7.png" alt="Public Transportation Co"
+                                class="brand_logo_img">
+                        </div>
+                    </div>
+                    <!-- Brand Group 2 (Duplicate for infinite seamless loop) -->
+                    <div class="brands_group" aria-hidden="true">
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand1.png" alt="Petronas" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand2.png" alt="Aljomaih Automotive" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand3.png" alt="APICO" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand4.png" alt="NajeebAuto" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand5.png" alt="APLG" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand6.png" alt="Samara" class="brand_logo_img">
+                        </div>
+                        <div class="brand_item">
+                            <img src="assets/imgs/brands/brand7.png" alt="Public Transportation Co"
+                                class="brand_logo_img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section -->
+        <section class="about_section" id="about">
+            <div class="container about_container">
+                <!-- Top Header & Story Row -->
+                <div class="row align_items_center about_top_row gy-4">
+                    <!-- Title & Badge Column -->
+                    <div class="col-12 col-lg-6 about_header_col" data-aos="fade-up" data-aos-duration="700">
+                        <div class="about_badge_wrap">
+                            <span class="about_pill_badge" data-i18n="about_badge">ABOUT US</span>
+                        </div>
+                        <h2 class="about_main_title" data-i18n="about_title">
+                            More Than <span class="highlight_text">Four<br>Decades</span> of Industry<br>Experience
+                        </h2>
+                    </div>
+
+                    <!-- Story Paragraph Column -->
+                    <div class="col-12 col-lg-6 about_desc_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="150">
+                        <p class="about_desc_text" data-i18n="about_desc">
+                            Service Equipment Company (SEC) was established in 1980 to meet the growing demand
+                            created
+                            by the Kingdom of Saudi Arabia's rapid development and the expansion of its automotive
+                            industry. Today, with more than four decades of experience, SEC combines industry
+                            expertise
+                            with innovation to deliver high-quality equipment and integrated technical solutions
+                            backed
+                            by specialized services and dependable after-sales support.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Statistics Cards Row -->
+                <div class="row about_stats_row gy-4">
+                    <!-- Stat Card 1 -->
+                    <div class="col-12 col-sm-6 col-lg-3 stat_card_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="100">
+                        <div class="about_stat_card">
+                            <h3 class="stat_card_title" data-i18n="stat_1_title">Experience</h3>
+                            <div class="stat_card_number counter_val" data-target="46" data-suffix="+"
+                                data-i18n="stat_1_number">46+</div>
+                            <p class="stat_card_desc" data-i18n="stat_1_desc">Years of experience serving the Saudi
+                                market.</p>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 2 -->
+                    <div class="col-12 col-sm-6 col-lg-3 stat_card_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="200">
+                        <div class="about_stat_card">
+                            <h3 class="stat_card_title" data-i18n="stat_2_title">Technical Team</h3>
+                            <div class="stat_card_number counter_val" data-target="50" data-suffix="+"
+                                data-i18n="stat_2_number">50+</div>
+                            <p class="stat_card_desc" data-i18n="stat_2_desc">Technicians and engineers supporting
+                                our
+                                customers.</p>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 3 -->
+                    <div class="col-12 col-sm-6 col-lg-3 stat_card_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="300">
+                        <div class="about_stat_card">
+                            <h3 class="stat_card_title" data-i18n="stat_3_title">Established</h3>
+                            <div class="stat_card_number counter_val" data-target="1980" data-i18n="stat_3_number">
+                                1980
+                            </div>
+                            <p class="stat_card_desc" data-i18n="stat_3_desc">The year Service Equipment Co. was
+                                established.</p>
+                        </div>
+                    </div>
+
+                    <!-- Stat Card 4 -->
+                    <div class="col-12 col-sm-6 col-lg-3 stat_card_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="400">
+                        <div class="about_stat_card">
+                            <h3 class="stat_card_title" data-i18n="stat_4_title">Saudi Coverage</h3>
+                            <div class="stat_card_number counter_val" data-target="3" data-i18n="stat_4_number">3
+                            </div>
+                            <p class="stat_card_desc" data-i18n="stat_4_desc">Major Saudi cities with SEC locations.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Services Section -->
+        <section class="services_section" id="services">
+            <div class="container services_container">
+                <div class="services_card_wrapper" data-aos="fade-up" data-aos-duration="850">
+                    <div class="row g-4 align_items_center services_main_row">
+
+                        <!-- Left Column: Media / Preview Image -->
+                        <div class="col-12 col-lg-6 services_media_col">
+                            <div class="services_img_wrap">
+                                <img src="assets/imgs/services_preview.png"
+                                    alt="Technical consultation and system integration planning"
+                                    class="services_main_img" data-i18n-attr="alt:services_alt">
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Content & Service Rows -->
+                        <div class="col-12 col-lg-6 services_content_col">
+                            <!-- Service Badge -->
+                            <div class="services_badge_wrap">
+                                <span class="services_pill_badge" data-i18n="services_badge">OUR SERVICES</span>
+                            </div>
+
+                            <!-- Section Title -->
+                            <h2 class="services_main_title" data-i18n="services_title">
+                                <span class="highlight_text">Integrated Solutions</span><br>
+                                Beyond Equipment
+                            </h2>
+
+                            <!-- Section Description -->
+                            <p class="services_intro_desc" data-i18n="services_desc">
+                                From consultation and procurement to installation, training, maintenance and repair,
+                                SEC provides end-to-end support throughout the equipment lifecycle.
+                            </p>
+
+                            <!-- Service Interactive List -->
+                            <div class="services_list_group">
+                                <!-- Service 1 (Active by default) -->
+                                <div class="service_item_row active" tabindex="0">
+                                    <div class="service_item_content">
+                                        <h3 class="service_item_title" data-i18n="service_1_title">CONSULTATION &
+                                            DESIGN</h3>
+                                        <p class="service_item_desc" data-i18n="service_1_desc">
+                                            Optimal layouts, equipment specifications and system integration based
+                                            on operational requirements.
+                                        </p>
+                                    </div>
+                                    <div class="service_arrow_btn" aria-hidden="true">
+                                        <i class="bi bi-arrow-right"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Service 2 -->
+                                <div class="service_item_row" tabindex="0">
+                                    <div class="service_item_content">
+                                        <h3 class="service_item_title" data-i18n="service_2_title">PROCUREMENT &
+                                            DELIVERY</h3>
+                                        <p class="service_item_desc" data-i18n="service_2_desc">
+                                            Equipment sourced from trusted international manufacturers and delivered
+                                            across the Kingdom.
+                                        </p>
+                                    </div>
+                                    <div class="service_arrow_btn" aria-hidden="true">
+                                        <i class="bi bi-arrow-right"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Service 3 -->
+                                <div class="service_item_row" tabindex="0">
+                                    <div class="service_item_content">
+                                        <h3 class="service_item_title" data-i18n="service_3_title">INSTALLATION &
+                                            COMMISSIONING</h3>
+                                        <p class="service_item_desc" data-i18n="service_3_desc">
+                                            Complete setup, calibration, testing and compliance verification by
+                                            qualified technicians.
+                                        </p>
+                                    </div>
+                                    <div class="service_arrow_btn" aria-hidden="true">
+                                        <i class="bi bi-arrow-right"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Service 4 -->
+                                <div class="service_item_row" tabindex="0">
+                                    <div class="service_item_content">
+                                        <h3 class="service_item_title" data-i18n="service_4_title">TRAINING &
+                                            HANDOVER</h3>
+                                        <p class="service_item_desc" data-i18n="service_4_desc">
+                                            Professional operator training supported by manuals and technical
+                                            documentation.
+                                        </p>
+                                    </div>
+                                    <div class="service_arrow_btn" aria-hidden="true">
+                                        <i class="bi bi-arrow-right"></i>
+                                    </div>
+                                </div>
+
+                                <!-- Service 5 -->
+                                <div class="service_item_row" tabindex="0">
+                                    <div class="service_item_content">
+                                        <h3 class="service_item_title" data-i18n="service_5_title">MAINTENANCE &
+                                            REPAIR</h3>
+                                        <p class="service_item_desc" data-i18n="service_5_desc">
+                                            Preventive maintenance, rapid-response support and spare-parts
+                                            availability to minimize downtime.
+                                        </p>
+                                    </div>
+                                    <div class="service_arrow_btn" aria-hidden="true">
+                                        <i class="bi bi-arrow-right"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Projects Section -->
+        <section class="projects_section" id="projects">
+            <div class="container projects_container">
+                <!-- Header Row -->
+                <div class="row align_items_end projects_header_row gy-4">
+                    <div class="col-12 col-lg-7 projects_title_col" data-aos="fade-up" data-aos-duration="700">
+                        <div class="projects_badge_wrap">
+                            <span class="projects_pill_badge" data-i18n="projects_badge">OUR PROJECTS</span>
+                        </div>
+                        <h2 class="projects_main_title" data-i18n="projects_title">
+                            <span class="highlight_text">Solutions Delivered</span><br>
+                            in the Real World
+                        </h2>
+                    </div>
+                    <div class="col-12 col-lg-5 projects_action_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="150">
+                        <p class="projects_intro_desc" data-i18n="projects_desc">
+                            Explore selected projects delivered through our equipment, installation and technical
+                            solutions across Saudi Arabia.
+                        </p>
+                        <a href="#projects" class="projects_view_all_link" data-i18n="projects_view_all">
+                            VIEW ALL PROJECTS <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Projects Swiper Carousel Container -->
+                <div class="projects_carousel_wrapper" data-aos="fade-up" data-aos-duration="850" data-aos-delay="250">
+                    <div class="swiper projects_swiper">
+                        <div class="swiper-wrapper">
+
+                            <!-- Slide 1: ARKAN Mobility -->
+                            <div class="swiper-slide project_slide">
+                                <div class="row g-4 align_items_stretch project_slide_row">
+                                    <!-- Main Wide Project Photo (Left) -->
+                                    <div class="col-12 col-lg-8 project_main_media_col">
+                                        <div class="project_main_img_box">
+                                            <img src="assets/imgs/project_1_main.jpg"
+                                                alt="ARKAN Mobility commercial vehicle service facility"
+                                                class="project_main_img" data-i18n-attr="alt:project_1_main_alt">
+                                        </div>
+                                    </div>
+
+                                    <!-- Detail & Info Column (Right) -->
+                                    <div class="col-12 col-lg-4 project_info_col">
+                                        <!-- Top Detail Photo -->
+                                        <div class="project_detail_img_box">
+                                            <img src="assets/imgs/project_1_detail.jpg"
+                                                alt="Truck tire maintenance and robotic mounting system"
+                                                class="project_detail_img" data-i18n-attr="alt:project_1_detail_alt">
+                                        </div>
+
+                                        <!-- Project Text & Details -->
+                                        <div class="project_info_content">
+                                            <span class="project_category_tag" data-i18n="project_1_tag">
+                                                PROJECT / AUTOMOTIVE SERVICE
+                                            </span>
+                                            <h3 class="project_item_title" data-i18n="project_1_title">
+                                                ARKAN Mobility &mdash; <span class="title_bold">Mobil Truck Tire
+                                                    Service</span>
+                                            </h3>
+                                            <p class="project_item_desc" data-i18n="project_1_desc">
+                                                Mobile truck tire service solutions designed to provide fast and
+                                                reliable
+                                                support for fleet operators while minimizing operational downtime.
+                                            </p>
+                                            <a href="#Contact" class="project_view_btn" data-i18n="project_1_link">
+                                                View Project <i class="bi bi-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 2: PetroServe Automated Fuel Dispensing -->
+                            <div class="swiper-slide project_slide">
+                                <div class="row g-4 align_items_stretch project_slide_row">
+                                    <div class="col-12 col-lg-8 project_main_media_col">
+                                        <div class="project_main_img_box">
+                                            <img src="assets/imgs/project_1_main.jpg"
+                                                alt="Automated fuel dispensing logistics center"
+                                                class="project_main_img" data-i18n-attr="alt:project_2_main_alt">
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-lg-4 project_info_col">
+                                        <div class="project_detail_img_box">
+                                            <img src="assets/imgs/project_1_detail.jpg"
+                                                alt="Electronic diagnostic and fuel monitoring systems"
+                                                class="project_detail_img" data-i18n-attr="alt:project_2_detail_alt">
+                                        </div>
+                                        <div class="project_info_content">
+                                            <span class="project_category_tag" data-i18n="project_2_tag">
+                                                PROJECT / INDUSTRIAL SOLUTIONS
+                                            </span>
+                                            <h3 class="project_item_title" data-i18n="project_2_title">
+                                                PetroServe &mdash; <span class="title_bold">Automated Fuel
+                                                    Dispensing</span>
+                                            </h3>
+                                            <p class="project_item_desc" data-i18n="project_2_desc">
+                                                Turnkey fuel management and automated diagnostic systems installed
+                                                for
+                                                comprehensive logistics and fleet maintenance centers.
+                                            </p>
+                                            <a href="#Contact" class="project_view_btn" data-i18n="project_2_link">
+                                                View Project <i class="bi bi-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Slide 3: National Transit Heavy Lifting Bay Setup -->
+                            <div class="swiper-slide project_slide">
+                                <div class="row g-4 align_items_stretch project_slide_row">
+                                    <div class="col-12 col-lg-8 project_main_media_col">
+                                        <div class="project_main_img_box">
+                                            <img src="assets/imgs/project_1_main.jpg"
+                                                alt="High-capacity commercial heavy lifting bays"
+                                                class="project_main_img" data-i18n-attr="alt:project_3_main_alt">
+                                        </div>
+                                    </div>
+                                    <div class="col-12 col-lg-4 project_info_col">
+                                        <div class="project_detail_img_box">
+                                            <img src="assets/imgs/project_1_detail.jpg"
+                                                alt="Hydraulic vehicle lifts and safety calibration"
+                                                class="project_detail_img" data-i18n-attr="alt:project_3_detail_alt">
+                                        </div>
+                                        <div class="project_info_content">
+                                            <span class="project_category_tag" data-i18n="project_3_tag">
+                                                PROJECT / COMMERCIAL FLEET
+                                            </span>
+                                            <h3 class="project_item_title" data-i18n="project_3_title">
+                                                National Transit &mdash; <span class="title_bold">Heavy Lifting Bay
+                                                    Setup</span>
+                                            </h3>
+                                            <p class="project_item_desc" data-i18n="project_3_desc">
+                                                High-capacity in-ground hydraulic vehicle lifts engineered for rapid
+                                                bus
+                                                and heavy commercial vehicle service turnaround.
+                                            </p>
+                                            <a href="#Contact" class="project_view_btn" data-i18n="project_3_link">
+                                                View Project <i class="bi bi-arrow-right"></i>
+                                            </a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                        <!-- Custom Pagination (Pill indicator & dots matching Figma) -->
+                        <div class="projects_pagination_wrap">
+                            <div class="swiper-pagination projects_swiper_pagination"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Our Products Section -->
+        <section class="products_section" id="products">
+            <div class="container products_container">
+                <div class="products_card_wrapper" data-aos="fade-up" data-aos-duration="850">
+                    <!-- Subtle Gradient Column Stripes Background Matching Figma -->
+                    <div class="products_bg_stripes" aria-hidden="true">
+                        <span class="stripe stripe_1"></span>
+                        <span class="stripe stripe_2"></span>
+                        <span class="stripe stripe_3"></span>
+                        <span class="stripe stripe_4"></span>
+                    </div>
+
+                    <!-- Products Header Row -->
+                    <div class="row align_items_center justify_content_between products_header_row gy-3">
+                        <div class="col-12 col-md-8 products_title_col">
+                            <div class="products_badge_wrap">
+                                <span class="products_pill_badge" data-i18n="products_badge">OUR PRODUCTS</span>
+                            </div>
+                            <h2 class="products_main_title" data-i18n="products_title">
+                                <span class="highlight_text">Quality Equipment</span><br>
+                                for Every Requirement
+                            </h2>
+                        </div>
+                        <div class="col-12 col-md-4 text-md-end products_action_col">
+                            <a href="product-listing.html" class="products_view_all_btn" data-i18n="products_view_all">
+                                VIEW ALL PRODUCTS <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Products 4-Column Grid -->
+                    <div class="row g-3 g-lg-4 products_grid_row">
+                        <!-- Product 1 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="50">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product1.png" alt="Wheel Alignment & Tire Service" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_1_title">Wheel Alignment & Tire Service
+                                </h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 2 (Active by default matching Figma) -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="100">
+                            <a href="product-detail.html" class="product_item_card active">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product2.png" alt="Car Washing Systems" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_2_title">Car Washing Systems</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="150">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product3.png" alt="EV service & maintenance equipment" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_3_title">EV service & maintenance
+                                    equipment</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="200">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product4.png" alt="Fuel Station & Petroleum" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_4_title">Fuel Station & Petroleum</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 5 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="250">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product5.png" alt="Vehicle Lifts & Hydraulics" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_5_title">Vehicle Lifts & Hydraulics</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="300">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product6.png" alt="Diesel Engine Service" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_6_title">Diesel Engine Service</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 7 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="350">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product7.png" alt="Lubrication & Fluid Control" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_7_title">Lubrication & Fluid Control</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 8 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="400">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product8.png" alt="Mechanical Hand Tools" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_8_title">Mechanical Hand Tools</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 9 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="450">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product9.png" alt="Air Compressors & Airlines" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_9_title">Air Compressors & Airlines</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 10 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="500">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product10.png" alt="Smart workshop & digital service management" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_10_title">Smart workshop & digital
+                                    service management</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 11 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="550">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product11.png" alt="Paint Booths & Body Shop" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_11_title">Paint Booths & Body Shop</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 12 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="600">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product12.png" alt="Electrical & A/C Service" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_12_title">Electrical & A/C Service</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 13 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="650">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product13.png" alt="Diagnostic & Engine tuning Equipment" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_13_title">Diagnostic & Engine tuning
+                                    Equipment</h3>
+                            </a>
+                        </div>
+
+                        <!-- Product 14 -->
+                        <div class="col-6 col-md-4 col-lg-3 product_card_col" data-aos="fade-up" data-aos-delay="700">
+                            <a href="product-detail.html" class="product_item_card">
+                                <div class="product_arrow_indicator"><i class="bi bi-arrow-up-right"></i></div>
+                                <div class="product_icon_wrap">
+                                    <img src="assets/imgs/Products Icons/product14.png" alt="ADAS calibration & advance diagnostic" class="product_icon_img">
+                                </div>
+                                <h3 class="product_item_title" data-i18n="prod_14_title">ADAS calibration & advance
+                                    diagnostic</h3>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blogs / News Section -->
+        <section class="blogs_section" id="blogs">
+            <div class="container blogs_container">
+                <!-- Header Row -->
+                <div class="row align_items_end blogs_header_row gy-4">
+                    <div class="col-12 col-lg-7 blogs_title_col" data-aos="fade-up" data-aos-duration="700">
+                        <div class="blogs_badge_wrap">
+                            <span class="blogs_pill_badge" data-i18n="blogs_badge">BLOGS</span>
+                        </div>
+                        <h2 class="blogs_main_title" data-i18n="blogs_title">
+                            Inside <span class="highlight_text">Service Equipment</span>
+                        </h2>
+                    </div>
+                    <div class="col-12 col-lg-5 blogs_action_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="150">
+                        <p class="blogs_intro_desc" data-i18n="blogs_desc">
+                            News, partnerships, industry developments and insights from Service Equipment Co.
+                        </p>
+                        <a href="#blogs" class="blogs_view_all_link" data-i18n="blogs_view_all">
+                            VIEW ALL NEWS <i class="bi bi-arrow-up-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 3-Column Blog Cards Row -->
+                <div class="row g-4 blogs_cards_row">
+                    <!-- Blog Card 1 -->
+                    <div class="col-12 col-md-6 col-lg-4 blog_card_col" data-aos="fade-up" data-aos-delay="100">
+                        <article class="blog_item_card">
+                            <div class="blog_img_wrap">
+                                <img src="assets/imgs/blog_1.jpg" alt="COMPAC hydraulic workshop equipment lineup"
+                                    class="blog_card_img" data-i18n-attr="alt:blog_1_alt">
+                            </div>
+                            <div class="blog_content_wrap">
+                                <div class="blog_meta_row">
+                                    <span class="blog_badge_pill" data-i18n="blog_category_news">NEWS</span>
+                                    <span class="blog_date_text" data-i18n="blog_1_date">29 / 07 / 2025</span>
+                                </div>
+                                <h3 class="blog_card_title" data-i18n="blog_1_title">
+                                    COMPAC is Back - Premium Workshop Equipment Now Available
+                                </h3>
+                                <p class="blog_card_excerpt" data-i18n="blog_1_desc">
+                                    We are proud to announce the return of COMPAC high-precision hydraulic jacks and
+                                    lifting solutions to our commercial lineup, backed by complete local training and
+                                    service support.
+                                </p>
+                                <a href="#blogs" class="blog_read_link" data-i18n="blog_read_more">
+                                    Read Article <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Blog Card 2 -->
+                    <div class="col-12 col-md-6 col-lg-4 blog_card_col" data-aos="fade-up" data-aos-delay="200">
+                        <article class="blog_item_card">
+                            <div class="blog_img_wrap">
+                                <img src="assets/imgs/blog_2.jpg" alt="Engineering team collaboration with Ravaglioli"
+                                    class="blog_card_img" data-i18n-attr="alt:blog_2_alt">
+                            </div>
+                            <div class="blog_content_wrap">
+                                <div class="blog_meta_row">
+                                    <span class="blog_badge_pill" data-i18n="blog_category_news">NEWS</span>
+                                    <span class="blog_date_text" data-i18n="blog_2_date">23 / 06 / 2025</span>
+                                </div>
+                                <h3 class="blog_card_title" data-i18n="blog_2_title">
+                                    Partnership in Motion with Ravaglioli Team
+                                </h3>
+                                <p class="blog_card_excerpt" data-i18n="blog_2_desc">
+                                    Strengthening our service capabilities through strategic collaboration and shared
+                                    expertise in workshop equipment and diagnostics.
+                                </p>
+                                <a href="#blogs" class="blog_read_link" data-i18n="blog_read_more">
+                                    Read Article <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Blog Card 3 -->
+                    <div class="col-12 col-md-6 col-lg-4 blog_card_col" data-aos="fade-up" data-aos-delay="300">
+                        <article class="blog_item_card">
+                            <div class="blog_img_wrap">
+                                <img src="assets/imgs/blog_3.jpg"
+                                    alt="Business partnership handshake at SAMOA Industrial facility"
+                                    class="blog_card_img" data-i18n-attr="alt:blog_3_alt">
+                            </div>
+                            <div class="blog_content_wrap">
+                                <div class="blog_meta_row">
+                                    <span class="blog_badge_pill" data-i18n="blog_category_news">NEWS</span>
+                                    <span class="blog_date_text" data-i18n="blog_3_date">23 / 06 / 2025</span>
+                                </div>
+                                <h3 class="blog_card_title" data-i18n="blog_3_title">
+                                    Strengthening Collaboration with Leading SAMOA Industrial
+                                </h3>
+                                <p class="blog_card_excerpt" data-i18n="blog_3_desc">
+                                    Expanding our reach and service capabilities through a deeper partnership with SAMOA
+                                    Industrial, focused on reliability and support.
+                                </p>
+                                <a href="#blogs" class="blog_read_link" data-i18n="blog_read_more">
+                                    Read Article <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Our Brands (Manufacturers) Section -->
+        <section class="our_brands_section" id="our_brands">
+            <span id="clients" class="section_anchor_offset"></span>
+            <div class="container our_brands_container">
+                <!-- Header Row -->
+                <div class="row align-items-end our_brands_header_row gy-4">
+                    <div class="col-12 col-lg-8 our_brands_title_col" data-aos="fade-up" data-aos-duration="700">
+                        <div class="our_brands_badge_wrap">
+                            <span class="our_brands_pill_badge" data-i18n="brands_grid_badge">OUR BRANDS</span>
+                        </div>
+                        <h2 class="our_brands_main_title" data-i18n="brands_grid_title">
+                            The Manufacturers Behind Our <span class="highlight_text">Equipment</span>
+                        </h2>
+                        <p class="our_brands_intro_desc" data-i18n="brands_grid_desc">
+                            A portfolio of trusted international brands, backed by SEC's local expertise and
+                            after-sales support.
+                        </p>
+                    </div>
+                    <div class="col-12 col-lg-4 our_brands_action_col" data-aos="fade-up" data-aos-duration="700"
+                        data-aos-delay="150">
+                        <a href="brands.html" class="btn_our_brands_outline" data-i18n="brands_grid_btn">
+                            VIEW ALL BRANDS <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- 18 Brands Grid Row (3 Rows x 6 Columns on Desktop) -->
+                <div class="row g-3 g-md-4 our_brands_grid_row">
+                    <!-- Brand 1: Ravaglioli -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up" data-aos-delay="50">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo1.png" alt="Ravaglioli Workshop Equipment" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 2: HPMM -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up" data-aos-delay="75">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo2.png" alt="HPMM Equipment" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 3: Baggy -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="100">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo3.png" alt="Baggy Industrial Tools" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 4: Termomeccanica GL -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="125">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo4.png" alt="Termomeccanica GL Spray Booths" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 5: AMGO Hydraulics -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="150">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo5.png" alt="AMGO Hydraulics Lifts" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 6: COMEC -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="175">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo6.png" alt="COMEC Precision Machine Tools" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 7: Airhorse -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="100">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo7.png" alt="Airhorse Industrial Compressors" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 8: TRIO -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="125">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo8.png" alt="TRIO Equipment Systems" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 9: GEDORE -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="150">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo9.png" alt="GEDORE Hand and Torque Tools" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 10: MO-TEC -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="175">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo10.png" alt="MO-TEC Diagnostic Innovation" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 11: Bennett -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="200">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo11.png" alt="Bennett Commercial Dispensers" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 12: DOOCAR -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="225">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo12.png" alt="DOOCAR Collision Repair Solutions" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 13: DECA -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="150">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo13.png" alt="DECA Battery Chargers and Welders" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 14: Hans Tools -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="175">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo14.png" alt="Hans Tools Professional Hand Tools" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 15: Accufill -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="200">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo15.png" alt="Accufill Tire Inflator Systems" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 16: UView -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="225">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo16.png" alt="UView Fluid and Diagnostic Solutions" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 17: CARMEC -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="250">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo17.png" alt="CARMEC Workshop Automation" class="brand_card_logo_img">
+                        </div>
+                    </div>
+
+                    <!-- Brand 18: TCE -->
+                    <div class="col-6 col-sm-4 col-md-4 col-lg-2 brand_logo_col" data-aos="fade-up"
+                        data-aos-delay="275">
+                        <div class="brand_logo_card">
+                            <img src="assets/imgs/OUR BRANDS/Brand_Logo18.png" alt="TCE Heavy Duty Equipment" class="brand_card_logo_img">
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CTA / Work Together Section -->
+        <section class="cta_work_section" id="contact_cta">
+            <div class="container cta_container">
+                <div class="row justify-content-center cta_content_row">
+                    <div class="col-12 col-lg-10 col-xl-8 text-center cta_content_col" data-aos="fade-up"
+                        data-aos-duration="800">
+                        <span class="cta_tagline" data-i18n="cta_tagline">LET'S WORK TOGETHER</span>
+                        <h2 class="cta_main_title" data-i18n="cta_title">
+                            Ready to Find the<br>
+                            <span class="highlight_text">Right Solution?</span>
+                        </h2>
+                        <p class="cta_sub_desc" data-i18n="cta_desc">
+                            Talk to our team about your equipment, service or project requirements.
+                        </p>
+                        <div class="cta_buttons_wrap">
+                            <a href="#contact" class="btn_cta_primary" data-i18n="cta_btn_quote">
+                                REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                            </a>
+                            <a href="#contact" class="btn_cta_secondary" data-i18n="cta_btn_contact">
+                                CONTACT US <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer_section" id="contact">
+        <!-- Tier 1: Main Navigation & Links Grid -->
+        <div class="footer_links_tier">
+            <div class="container footer_container">
+                <div class="row g-4 g-lg-5 footer_links_row">
+                    <!-- Column 1: Main Pages -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="50">
+                        <h4 class="footer_col_title" data-i18n="footer_col_main">MAIN PAGES</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="index.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_home">Home</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="about.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_about">About Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="services.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_services">Services</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="products.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_products">Products</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#projects" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_projects">Projects</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="clients.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_clients">Our Clients</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="brands.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_brands">Brands</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#contact" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_contact">Contact Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Investor Relations & Corporate -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_investors">INVESTOR RELATIONS</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_investors">Investor Relations</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="company-overview.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_overview">Company Overview</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="financial-information.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_financial">Financial Information</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="corporate-governance.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_ir_governance">Corporate Governance</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html#announcements" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_tadawul">Tadawul Announcements</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_corporate">CORPORATE</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_careers">Careers</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_news">News</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_blog">Blog</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Resources & Legal -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="150">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_resources">RESOURCES</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="product-listing.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_prod_search">Product Search</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_quote">Request a Quote</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_catalogues">Download Catalogues</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_datasheets">Datasheets</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_legal">LEGAL</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_privacy">Privacy & PDPL Policy</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_terms">Terms & Conditions</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Contact -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="200">
+                        <h4 class="footer_col_title" data-i18n="footer_col_contact">CONTACT</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_link footer_contact_link">
+                                    <span class="footer_link_text" data-i18n="footer_email">info@serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="https://serviceequipment.com.sa" target="_blank" rel="noopener"
+                                    class="footer_link footer_contact_link">
+                                    <span class="footer_link_text" data-i18n="footer_website">serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 2: Blue Information Bar -->
+        <div class="footer_info_tier">
+            <div class="container footer_info_container">
+                <div class="row align-items-center gy-4 footer_info_row">
+                    <!-- Brand summary (Left) -->
+                    <div class="col-12 col-lg-4 footer_brand_summary_col">
+                        <div class="footer_brand_logo_wrap mb-2">
+                            <img src="assets/imgs/Logo.png"
+                                onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                                alt="Service Equipment Co." class="footer_logo_img">
+                        </div>
+                        <p class="footer_brand_desc" data-i18n="footer_brand_desc">
+                            Advanced equipment, integrated solutions and reliable support for businesses across Saudi Arabia.
+                        </p>
+                    </div>
+
+                    <!-- Metadata Grid (Right) -->
+                    <div class="col-12 col-lg-8 footer_meta_grid_col">
+                        <div class="row g-3 g-md-0 footer_meta_row">
+                            <!-- Info 1: Contact -->
+                            <div class="col-12 col-md-3 footer_meta_item">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_contact">CONTACT</h5>
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_meta_link"
+                                    data-i18n="footer_email">
+                                    info@serviceequipment.com.sa
+                                </a>
+                            </div>
+
+                            <!-- Info 2: Head Office -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_office">HEAD OFFICE</h5>
+                                <p class="footer_meta_text" data-i18n="footer_office_address">
+                                    Jeddah, Al Sulaymaniyah, King Abdullah Road
+                                </p>
+                            </div>
+
+                            <!-- Info 3: Locations -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_locations">LOCATIONS</h5>
+                                <ul class="footer_locations_list">
+                                    <li data-i18n="footer_loc_jeddah">&bull; Jeddah</li>
+                                    <li data-i18n="footer_loc_dammam">&bull; Dammam</li>
+                                    <li data-i18n="footer_loc_riyadh">&bull; Riyadh</li>
+                                </ul>
+                            </div>
+
+                            <!-- Info 4: Working Hours -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_hours">WORKING HOURS</h5>
+                                <p class="footer_meta_text" data-i18n="footer_hours_val">
+                                    Sun-Thu: 8:00am-5:00pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 3: Bottom Copyright & Legal Bar -->
+        <div class="footer_bottom_tier">
+            <div class="container footer_bottom_container">
+                <div class="row align-items-center gy-3 footer_bottom_row">
+                    <div class="col-12 col-md-5 footer_bottom_col footer_copy_col">
+                        <p class="footer_copyright_text" data-i18n="footer_copyright">
+                            &copy; 2026 Service Equipment Co. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4 footer_bottom_col text-md-center footer_legal_col">
+                        <div class="footer_bottom_legal_wrap">
+                            <a href="index.html#contact" class="footer_bottom_link" data-i18n="footer_bottom_privacy">Privacy Policy</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link" data-i18n="footer_bottom_terms">Terms & Conditions</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link" data-i18n="footer_bottom_pdpl">PDPL</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 footer_bottom_col text-md-end footer_lang_col">
+                        <button type="button" class="footer_lang_btn" id="footerLangBtn" data-i18n="footer_lang_label">
+                            EN | العربية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back_to_top_btn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.2.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+        </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Language Translation Script -->
+    <script src="assets/js/language.js"></script>
+
+    <!-- Custom Main Script -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,1213 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- Character Set & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title data-i18n="ir_page_title">Investor Relations | Service Equipment Co.</title>
+    <meta name="description"
+        content="Transparent reporting, responsible governance and timely market information for SEC shareholders and the investment community across Saudi Arabia.">
+    <meta name="keywords"
+        content="Investor Relations, SEC shareholders, financial announcements, governance, investment Saudi Arabia, Service Equipment Co">
+    <meta name="author" content="Service Equipment Co.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Investor Relations | Service Equipment Co.">
+    <meta property="og:description"
+        content="Transparent reporting, responsible governance and timely market information for SEC shareholders and the investment community.">
+    <meta property="og:image" content="assets/imgs/Hero_bg.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Investor Relations | Service Equipment Co.">
+    <meta name="twitter:description"
+        content="Transparent reporting, responsible governance and timely market information for SEC shareholders.">
+    <meta name="twitter:image" content="assets/imgs/Hero_bg.png">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/imgs/Favicon.svg" type="image/svg+xml">
+
+    <!-- Bootstrap 5.2.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="header_section" id="header_section" data-aos="fade-down" data-aos-duration="800">
+        <div class="container header_container">
+            <div class="header_inner_row">
+
+                <!-- Brand Logo (Left in LTR / Right in RTL) -->
+                <div class="brand_col">
+                    <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                        <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                            alt="Service Equipment Co. Logo" class="brand_logo_img">
+                    </a>
+                </div>
+
+                <!-- Center Floating Navigation Island -->
+                <div class="nav_island_wrapper d-none d-lg-flex">
+                    <nav class="nav_island" aria-label="Main Navigation">
+                        <ul class="nav_menu_list">
+                            <li class="nav_menu_item">
+                                <a href="index.html" class="nav_menu_link" data-i18n="nav_home">Home</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="about.html" class="nav_menu_link" data-i18n="nav_about">About</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="services.html" class="nav_menu_link" data-i18n="nav_services">Services</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="products.html" class="nav_menu_link" data-i18n="nav_products">Products</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="clients.html" class="nav_menu_link" data-i18n="nav_clients">Clients</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="brands.html" class="nav_menu_link" data-i18n="nav_brands">Brands</a>
+                            </li>
+                            <li class="nav_menu_item nav_dropdown_item">
+                                <a href="investor-relations.html" class="nav_menu_link active nav_dropdown_toggle"><span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i></a>
+                                <ul class="nav_dropdown_menu">
+                                    <li><a href="investor-relations.html" class="nav_dropdown_link active" data-i18n="nav_investors">Investor Relations</a></li>
+                                    <li><a href="company-overview.html" class="nav_dropdown_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                                    <li><a href="financial-information.html" class="nav_dropdown_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                                    <li><a href="corporate-governance.html" class="nav_dropdown_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="index.html#contact" class="nav_menu_link" data-i18n="nav_contact">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Right Action Buttons (Search & Dual Language Switcher) -->
+                <div class="actions_col">
+                    <!-- Search Trigger Button -->
+                    <button type="button" class="action_btn_icon" id="searchTriggerBtn" aria-label="Search"
+                        data-i18n-attr="aria-label:search_aria" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Language Switcher Button -->
+                    <button type="button" class="action_btn_pill" id="langToggleBtn" aria-label="Change Language">
+                        <i class="bi bi-globe"></i>
+                        <span class="lang_switch_text" data-i18n="lang_code">EN</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggler (Hamburger) -->
+                    <button class="navbar_toggler_btn d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileNavOffcanvas" aria-controls="mobileNavOffcanvas"
+                        aria-label="Toggle navigation">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <!-- Mobile Offcanvas Menu (Clean Slide-in Navigation for Smartphones & Tablets) -->
+    <div class="offcanvas offcanvas_custom offcanvas-start" tabindex="-1" id="mobileNavOffcanvas"
+        aria-labelledby="mobileNavLabel">
+        <div class="offcanvas-header offcanvas_header_custom">
+            <h5 class="offcanvas-title" id="mobileNavLabel">
+                <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                    alt="Service Equipment Co." class="brand_logo_img">
+            </h5>
+            <button type="button" class="btn_close_custom" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body offcanvas_body_custom">
+            <ul class="mobile_nav_list">
+                <li class="mobile_nav_item">
+                    <a href="index.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_home">Home</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="about.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_about">About</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="services.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_services">Services</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="products.html" class="mobile_nav_link active" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_products">Products</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="clients.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_clients">Clients</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="brands.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_brands">Brands</a>
+                </li>
+                <li class="mobile_nav_item mobile_dropdown_item">
+                    <a href="javascript:void(0)" class="mobile_nav_link mobile_dropdown_toggle d-flex justify-content-between align-items-center active" data-bs-toggle="collapse" data-bs-target="#mobileIrMenu" aria-expanded="true">
+                        <span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <div class="collapse show" id="mobileIrMenu">
+                        <ul class="mobile_sub_list">
+                            <li><a href="investor-relations.html" class="mobile_sub_link active" data-i18n="nav_investors">Investor Relations</a></li>
+                            <li><a href="company-overview.html" class="mobile_sub_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                            <li><a href="financial-information.html" class="mobile_sub_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                            <li><a href="corporate-governance.html" class="mobile_sub_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="index.html#contact" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!-- Search Modal Component -->
+    <div class="modal fade modal_custom" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal_content_custom">
+                <div class="modal-header modal_header_custom border-0">
+                    <h5 class="modal-title" id="searchModalLabel" data-i18n="search_aria">Search</h5>
+                    <button type="button" class="btn_close_custom" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <div class="modal-body modal_body_custom">
+                    <form class="search_form" onsubmit="event.preventDefault();">
+                        <div class="search_input_wrap">
+                            <i class="bi bi-search search_form_icon"></i>
+                            <input type="search" class="search_input_field"
+                                placeholder="Search products, equipment, solutions..." aria-label="Search site content">
+                            <button type="submit" class="search_submit_btn">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         Section 1: Investor Relations Hero Section
+         ========================================================================== -->
+    <div class="heroside_padding">
+        <section class="ir_hero_section" id="hero_section">
+            <div class="ir_hero_overlay"></div>
+            <div class="container">
+                <div class="ir_hero_container">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-8" data-aos="fade-up" data-aos-duration="1000">
+
+                            <!-- Capsule Badge -->
+                            <div class="about_hero_badge_pill">
+                                <span class="hero_badge_text" data-i18n="ir_hero_badge">Investor Relations</span>
+                            </div>
+
+                            <!-- Fluid Main Heading -->
+                            <h1 class="ir_hero_title">
+                                <span data-i18n="ir_hero_title_p1">Investor</span>
+                                <span class="highlight_text" data-i18n="ir_hero_title_highlight">Relations</span>
+                            </h1>
+
+                            <!-- Hero Narrative Description -->
+                            <p class="ir_hero_desc" data-i18n="ir_hero_desc">
+                                Transparent reporting, responsible governance and timely market information for SEC
+                                shareholders
+                                and the investment community.
+                            </p>
+
+                            <!-- Dual Action Buttons -->
+                            <div class="about_hero_actions d-flex flex-wrap gap-3">
+                                <a href="#contact_cta" class="btn_primary_custom" data-i18n="ir_hero_btn_quote">
+                                    REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                                </a>
+                                <a href="#contact" class="btn_outline_custom" data-i18n="ir_hero_btn_contact">
+                                    CONTACT US <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================================================================
+         Section 2: Investor Relations Overview
+         ========================================================================== -->
+    <section class="ir_overview_section" id="overview">
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="clients_section_header" style="margin: unset; text-align: start;" data-aos="fade-up">
+                <span class="clients_pill_badge" data-i18n="ir_overview_badge">OVERVIEW</span>
+                <h2 class="clients_main_title">
+                    <span data-i18n="ir_overview_title_p1">Investor Relations</span>
+                    <span class="highlight_text" data-i18n="ir_overview_title_highlight">Overview</span>
+                </h2>
+                <p style="margin: unset;" class="clients_intro_desc" data-i18n="ir_overview_desc">
+                    SEC provides clear, timely information to support informed investment decisions and long-term
+                    shareholder confidence.
+                </p>
+            </div>
+
+            <!-- Top Cards Row: Partner Card (Left) + 4 Metrics (Right) -->
+            <div class="row g-4 mb-4 mt-3">
+                <!-- Left: Partner Card -->
+                <div class="col-12 col-lg-5" data-aos="fade-up" data-aos-delay="100">
+                    <div class="ir_partner_card">
+                        <div>
+                            <h3 class="ir_partner_title" data-i18n="ir_card_partner_title">
+                                A dependable industrial partner since 1980
+                            </h3>
+                            <p class="ir_partner_desc" data-i18n="ir_card_partner_desc">
+                                Our Investor Relations program connects shareholders with SEC's strategy, performance,
+                                governance and disclosures. We aim to maintain an open dialogue and make essential
+                                information easy to access.
+                            </p>
+                        </div>
+                        <div>
+                            <a href="mailto:ir@secl.com.sa" class="ir_partner_email_link">
+                                <i class="bi bi-envelope"></i> ir@secl.com.sa
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: 4 Metrics Grid -->
+                <div class="col-12 col-lg-7" data-aos="fade-up" data-aos-delay="150">
+                    <div class="row g-3 h-100">
+                        <div class="col-12 col-sm-6">
+                            <div class="ir_metric_card">
+                                <div class="ir_metric_val" data-i18n="ir_metric_1_val">SAR 240M</div>
+                                <div class="ir_metric_label" data-i18n="ir_metric_1_label">Paid-up capital</div>
+                                <div class="ir_metric_sub" data-i18n="ir_metric_1_sub">As of FY 2025</div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="ir_metric_card">
+                                <div class="ir_metric_val" data-i18n="ir_metric_2_val">24.0M</div>
+                                <div class="ir_metric_label" data-i18n="ir_metric_2_label">Listed Shares</div>
+                                <div class="ir_metric_sub" data-i18n="ir_metric_2_sub">Nominal value SAR 10</div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="ir_metric_card">
+                                <div class="ir_metric_val" data-i18n="ir_metric_3_val">31.8%</div>
+                                <div class="ir_metric_label" data-i18n="ir_metric_3_label">Free float</div>
+                                <div class="ir_metric_sub" data-i18n="ir_metric_3_sub">Tadawul market data</div>
+                            </div>
+                        </div>
+                        <div class="col-12 col-sm-6">
+                            <div class="ir_metric_card">
+                                <div class="ir_metric_val" data-i18n="ir_metric_4_val">6,420+</div>
+                                <div class="ir_metric_label" data-i18n="ir_metric_4_label">Listed Shares</div>
+                                <div class="ir_metric_sub" data-i18n="ir_metric_4_sub">Nominal value SAR 10</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Row: 3 Stock & Key Figures Cards -->
+            <div class="row g-4" id="financials">
+                <!-- Card 1: Shares Price -->
+                <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="ir_chart_card">
+                        <div class="ir_chart_header">
+                            <h4 class="ir_chart_title" data-i18n="ir_chart_1_title">Shares Price</h4>
+                            <span class="ir_chart_pill">12M</span>
+                        </div>
+                        <div class="ir_chart_big_val" data-i18n="ir_chart_1_val">SAR 76.80</div>
+                        <div class="ir_chart_sparkline_wrap">
+                            <svg class="ir_sparkline_svg" viewBox="0 0 240 60" preserveAspectRatio="none">
+                                <path d="M 0,50 Q 30,55 50,42 T 90,36 T 130,42 T 160,26 T 190,30 T 240,10" fill="none"
+                                    stroke="#00a3e0" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Trading Volume -->
+                <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="150">
+                    <div class="ir_chart_card">
+                        <div class="ir_chart_header">
+                            <h4 class="ir_chart_title" data-i18n="ir_chart_2_title">Trading volume</h4>
+                            <span class="ir_chart_pill">12M</span>
+                        </div>
+                        <div class="ir_chart_big_val" data-i18n="ir_chart_2_val">428.3K</div>
+                        <div class="ir_bars_wrap">
+                            <div class="ir_bar_item" style="height: 38%;"></div>
+                            <div class="ir_bar_item" style="height: 24%;"></div>
+                            <div class="ir_bar_item" style="height: 48%;"></div>
+                            <div class="ir_bar_item" style="height: 36%;"></div>
+                            <div class="ir_bar_item" style="height: 60%;"></div>
+                            <div class="ir_bar_item" style="height: 52%;"></div>
+                            <div class="ir_bar_item" style="height: 75%;"></div>
+                            <div class="ir_bar_item" style="height: 72%;"></div>
+                            <div class="ir_bar_item" style="height: 42%;"></div>
+                            <div class="ir_bar_item" style="height: 80%;"></div>
+                            <div class="ir_bar_item" style="height: 78%;"></div>
+                            <div class="ir_bar_item" style="height: 55%;"></div>
+                            <div class="ir_bar_item" style="height: 92%;"></div>
+                            <div class="ir_bar_item" style="height: 96%;"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Key Figures -->
+                <div class="col-12 col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="ir_chart_card">
+                        <div class="ir_chart_header">
+                            <h4 class="ir_chart_title" data-i18n="ir_chart_3_title">Key Figures</h4>
+                            <span class="ir_chart_pill">12M</span>
+                        </div>
+                        <div class="ir_chart_big_val" data-i18n="ir_chart_3_sub">FY 2025</div>
+                        <ul class="ir_key_figures_list">
+                            <li class="ir_key_figure_row">
+                                <span class="ir_key_figure_label" data-i18n="ir_chart_3_cap_label">Market cap</span>
+                                <span class="ir_key_figure_val" data-i18n="ir_chart_3_cap_val">SAR 1.84B</span>
+                            </li>
+                            <li class="ir_key_figure_row">
+                                <span class="ir_key_figure_label" data-i18n="ir_chart_3_float_label">Free float</span>
+                                <span class="ir_key_figure_val">31.8%</span>
+                            </li>
+                            <li class="ir_key_figure_row">
+                                <span class="ir_key_figure_label" data-i18n="ir_chart_3_pe_label">P/E ratio</span>
+                                <span class="ir_key_figure_val">14.2x</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         Section 3: Company Announcements
+         ========================================================================== -->
+    <section class="ir_announcements_section" id="announcements">
+        <div class="container">
+            <div class="ir_announcements_container" data-aos="fade-up">
+
+                <!-- Header Row -->
+                <div class="ir_ann_top_row">
+                    <div>
+                        <span class="clients_pill_badge" data-i18n="ir_announcements_badge">ANNOUNCEMENTS</span>
+                        <h2 class="clients_main_title mb-2">
+                            <span data-i18n="ir_announcements_title_p1">Company</span>
+                            <span class="highlight_text"
+                                data-i18n="ir_announcements_title_highlight">Announcements</span>
+                        </h2>
+                        <p class="clients_intro_desc m-0 text-start" data-i18n="ir_announcements_desc">
+                            Official company news, disclosures and market updates.
+                        </p>
+                    </div>
+                    <div>
+                        <div class="ir_ann_source_text" data-i18n="ir_announcements_source">
+                            DATA SOURCE Tadawul Announcements – SEC
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Announcements Table -->
+                <div class="ir_ann_table_card table-responsive">
+                    <table class="ir_ann_table">
+                        <thead>
+                            <tr>
+                                <th style="width: 18%;" data-i18n="ir_ann_th_date">DATE</th>
+                                <th style="width: 70%;" data-i18n="ir_ann_th_ann">ANNOUNCEMENT</th>
+                                <th style="width: 12%; text-align: end;" data-i18n="ir_ann_th_action">ACTION</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>28 Sep 2026</td>
+                                <td data-i18n="ir_ann_1_title">SEC announces contract award for integrated service
+                                    centers</td>
+                                <td style="text-align: end;">
+                                    <a href="javascript:void(0)" class="ir_ann_view_link">
+                                        <span data-i18n="ir_ann_view">View</span> <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>14 Aug 2026</td>
+                                <td data-i18n="ir_ann_2_title">Interim financial results for the six-month period</td>
+                                <td style="text-align: end;">
+                                    <a href="javascript:void(0)" class="ir_ann_view_link">
+                                        <span data-i18n="ir_ann_view">View</span> <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>03 Jun 2026</td>
+                                <td data-i18n="ir_ann_3_title">Results of the Ordinary General Assembly Meeting</td>
+                                <td style="text-align: end;">
+                                    <a href="javascript:void(0)" class="ir_ann_view_link">
+                                        <span data-i18n="ir_ann_view">View</span> <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>21 Apr 2026</td>
+                                <td data-i18n="ir_ann_4_title">Invitation to attend the General Assembly Meeting</td>
+                                <td style="text-align: end;">
+                                    <a href="javascript:void(0)" class="ir_ann_view_link">
+                                        <span data-i18n="ir_ann_view">View</span> <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>18 Mar 2026</td>
+                                <td data-i18n="ir_ann_5_title">Annual financial results for the year ended 31 December
+                                    2025</td>
+                                <td style="text-align: end;">
+                                    <a href="javascript:void(0)" class="ir_ann_view_link">
+                                        <span data-i18n="ir_ann_view">View</span> <i class="bi bi-arrow-up-right"></i>
+                                    </a>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Pagination -->
+                <div class="ir_pagination_wrap">
+                    <a href="javascript:void(0)" class="ir_page_btn active">1</a>
+                    <a href="javascript:void(0)" class="ir_page_btn">2</a>
+                    <a href="javascript:void(0)" class="ir_page_btn">3</a>
+                    <a href="javascript:void(0)" class="ir_page_next_btn">
+                        <span data-i18n="ir_page_next">Next</span> <i class="bi bi-arrow-right"></i>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         Section 4: Investment Opportunities - Industrial Center
+         ========================================================================== -->
+    <section class="ir_opp_section" id="opportunities">
+        <div class="container">
+            <div class="ir_opp_card" data-aos="fade-up">
+                <div class="row align-items-center g-4">
+                    <!-- Photo Column -->
+                    <div class="col-12 col-lg-6">
+                        <div class="ir_opp_img_wrap">
+                            <img src="assets/imgs/services_preview.png" alt="Investment Opportunities Industrial Center"
+                                class="ir_opp_img">
+                        </div>
+                    </div>
+
+                    <!-- Content Column -->
+                    <div class="col-12 col-lg-6">
+                        <div class="ir_opp_content_col">
+                            <div>
+                                <span class="clients_pill_badge" data-i18n="ir_opp_badge">INVESTMENT
+                                    OPPORTUNITIES</span>
+                            </div>
+                            <h2 class="ir_opp_title">
+                                <span data-i18n="ir_opp_title_p1">Investment Opportunities</span>
+                                <span class="highlight_text" data-i18n="ir_opp_title_highlight">Industrial Center</span>
+                            </h2>
+                            <p class="ir_opp_desc" data-i18n="ir_opp_desc">
+                                Explore partnership and investment opportunities within SEC's planned industrial center
+                                designed to expand local capability, technical training and lifecycle support for
+                                advanced equipment.
+                            </p>
+                            <div>
+                                <a href="#contact" class="btn_primary_custom" data-i18n="ir_opp_btn">
+                                    EXPLORE THE OPPORTUNITY <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         Section 5: Corporate Governance at a Glance
+         ========================================================================== -->
+    <section class="ir_gov_section" id="governance">
+        <div class="container">
+
+            <!-- Section Intro -->
+            <div class="clients_section_header" data-aos="fade-up">
+                <span class="clients_pill_badge" data-i18n="ir_gov_badge">GOVERNANCE</span>
+                <h2 class="clients_main_title">
+                    <span data-i18n="ir_gov_title_p1">Governance at a</span>
+                    <span class="highlight_text" data-i18n="ir_gov_title_highlight">Glance</span>
+                </h2>
+                <p class="clients_intro_desc" data-i18n="ir_gov_desc">
+                    An accountable structure built around effective oversight, transparent disclosure and the
+                    protection of shareholder rights.
+                </p>
+            </div>
+
+            <!-- Part A: General Assembly Updates -->
+            <div class="mb-5" data-aos="fade-up">
+                <h3 class="ir_gov_subheading" data-i18n="ir_gov_sub1">General Assembly information & updates</h3>
+                <div class="ir_ann_table_card">
+                    <div class="ir_ga_row">
+                        <div class="ir_ga_title" data-i18n="ir_gov_ga1_title">Ordinary General Assembly</div>
+                        <div class="ir_ga_date">03 June 2026</div>
+                        <div class="ir_ga_status" data-i18n="ir_gov_ga1_status">Meeting concluded</div>
+                        <div>
+                            <a href="javascript:void(0)" class="ir_ga_action" data-i18n="ir_gov_ga1_action">View
+                                update</a>
+                        </div>
+                    </div>
+                    <div class="ir_ga_row">
+                        <div class="ir_ga_title" data-i18n="ir_gov_ga2_title">Extraordinary General Assembly</div>
+                        <div class="ir_ga_date">19 November 2025</div>
+                        <div class="ir_ga_status" data-i18n="ir_gov_ga2_status">Resolutions published</div>
+                        <div>
+                            <a href="javascript:void(0)" class="ir_ga_action" data-i18n="ir_gov_ga2_action">Download
+                                MOM</a>
+                        </div>
+                    </div>
+                    <div class="ir_ga_row">
+                        <div class="ir_ga_title" data-i18n="ir_gov_ga3_title">Ordinary General Assembly</div>
+                        <div class="ir_ga_date">22 May 2025</div>
+                        <div class="ir_ga_status" data-i18n="ir_gov_ga3_status">Annual agenda approved</div>
+                        <div>
+                            <a href="javascript:void(0)" class="ir_ga_action" data-i18n="ir_gov_ga3_action">Download
+                                MOM</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part B: Organizational Structure Tree Card -->
+            <div class="ir_org_chart_card" data-aos="fade-up">
+                <h3 class="ir_gov_subheading" data-i18n="ir_gov_sub2">Organizational structure</h3>
+
+                <!-- Level 1: Shareholders' GA -->
+                <div class="ir_org_level_wrap">
+                    <div class="ir_org_box" data-i18n="ir_org_l1">Shareholders' General Assembly</div>
+                </div>
+                <div class="ir_org_tree_line"></div>
+
+                <!-- Level 2: Board of Directors -->
+                <div class="ir_org_level_wrap">
+                    <div class="ir_org_box border_accent_blue" data-i18n="ir_org_l2">Board of Directors</div>
+                </div>
+                <div class="ir_org_tree_line"></div>
+
+                <!-- Level 3: 3 Pillars (Audit, CEO, Nomination) -->
+                <div class="ir_org_pillars_row">
+                    <div class="ir_org_box" data-i18n="ir_org_l3_audit">Audit Committee</div>
+                    <div class="ir_org_box border_accent_ceo" data-i18n="ir_org_l3_ceo">Chief Executive Officer</div>
+                    <div class="ir_org_box" data-i18n="ir_org_l3_nom">Nomination & Rewards</div>
+                </div>
+
+                <!-- Level 4: 4 Divisions -->
+                <div class="ir_org_divs_row">
+                    <div class="ir_org_box border_accent_green" data-i18n="ir_org_l4_fin">Finance</div>
+                    <div class="ir_org_box border_accent_purple" data-i18n="ir_org_l4_ops">Operations</div>
+                    <div class="ir_org_box border_accent_orange" data-i18n="ir_org_l4_com">Commercial</div>
+                    <div class="ir_org_box border_accent_cyan" data-i18n="ir_org_l4_shared">Shared Services</div>
+                </div>
+            </div>
+
+            <!-- Part C: Corporate Governance Framework (6 Cards) -->
+            <div class="mb-5" data-aos="fade-up">
+                <h3 class="ir_gov_subheading" data-i18n="ir_gov_sub3">Corporate governance framework</h3>
+                <div class="row g-3">
+                    <div class="col-12 col-md-4">
+                        <div class="ir_framework_card">
+                            <div class="ir_framework_num">01</div>
+                            <h4 class="ir_framework_title" data-i18n="ir_framework_1_title">Board oversight</h4>
+                            <p class="ir_framework_desc" data-i18n="ir_framework_1_desc">Clear accountabilities and
+                                independent oversight.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="ir_framework_card">
+                            <div class="ir_framework_num">02</div>
+                            <h4 class="ir_framework_title" data-i18n="ir_framework_2_title">Risk & compliance</h4>
+                            <p class="ir_framework_desc" data-i18n="ir_framework_2_desc">Integrated enterprise risk and
+                                compliance controls.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="ir_framework_card">
+                            <div class="ir_framework_num">03</div>
+                            <h4 class="ir_framework_title" data-i18n="ir_framework_3_title">Audit assurance</h4>
+                            <p class="ir_framework_desc" data-i18n="ir_framework_3_desc">Independent audit committee and
+                                assurance program.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="ir_framework_card">
+                            <div class="ir_framework_num">04</div>
+                            <h4 class="ir_framework_title" data-i18n="ir_framework_4_title">Disclosure</h4>
+                            <p class="ir_framework_desc" data-i18n="ir_framework_4_desc">Timely reporting, market
+                                disclosure and transparency.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="ir_framework_card">
+                            <div class="ir_framework_num">05</div>
+                            <h4 class="ir_framework_title" data-i18n="ir_framework_5_title">Stakeholder rights</h4>
+                            <p class="ir_framework_desc" data-i18n="ir_framework_5_desc">Equitable treatment and
+                                protected shareholder rights.</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4">
+                        <div class="ir_framework_card">
+                            <div class="ir_framework_num">06</div>
+                            <h4 class="ir_framework_title" data-i18n="ir_framework_6_title">Ethics</h4>
+                            <p class="ir_framework_desc" data-i18n="ir_framework_6_desc">Code-led conduct and
+                                responsible business practices.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Part D: Yearly Reports Download Rows -->
+            <div class="ir_yearly_reports_wrap" data-aos="fade-up">
+                <h3 class="ir_gov_subheading" data-i18n="ir_gov_sub4">Yearly reports</h3>
+
+                <!-- 2025 -->
+                <div class="ir_year_row">
+                    <div class="ir_year_badge">2025</div>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_bod">Board of
+                                Directors' Report</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_audit">Audit Committee
+                                Report</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_fs">Financial
+                                Statements</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- 2024 -->
+                <div class="ir_year_row">
+                    <div class="ir_year_badge">2024</div>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_bod">Board of
+                                Directors' Report</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_audit">Audit Committee
+                                Report</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_fs">Financial
+                                Statements</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                </div>
+
+                <!-- 2023 -->
+                <div class="ir_year_row">
+                    <div class="ir_year_badge">2023</div>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_bod">Board of
+                                Directors' Report</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_audit">Audit Committee
+                                Report</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                    <a href="javascript:void(0)" class="ir_report_item_card">
+                        <span><i class="bi bi-file-earmark-text"></i> <span data-i18n="ir_report_fs">Financial
+                                Statements</span></span>
+                        <i class="bi bi-download"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+         Section 6: Investor Relations Contact & Meeting Request
+         ========================================================================== -->
+    <section class="ir_contact_meeting_section" id="contact">
+        <div class="container">
+            <div class="ir_meeting_container" data-aos="fade-up">
+                <div class="row g-4 align-items-stretch">
+
+                    <!-- Left: Contact Information Card -->
+                    <div class="col-12 col-lg-4">
+                        <div class="ir_contact_info_card">
+                            <span class="clients_pill_badge mb-3" data-i18n="ir_contact_badge">INVESTOR RELATIONS
+                                CONTACT</span>
+                            <h3 class="ir_contact_card_title" data-i18n="ir_contact_title">Let's start a conversation
+                            </h3>
+
+                            <div class="ir_contact_block">
+                                <div class="ir_contact_label" data-i18n="ir_contact_email_label">EMAIL</div>
+                                <div class="ir_contact_val">
+                                    <a href="mailto:ir@secl.com.sa">ir@secl.com.sa</a>
+                                </div>
+                            </div>
+
+                            <div class="ir_contact_block">
+                                <div class="ir_contact_label" data-i18n="ir_contact_phone_label">PHONE</div>
+                                <div class="ir_contact_val">
+                                    <a href="tel:+966112655000">+966 11 265 5000</a>
+                                </div>
+                            </div>
+
+                            <div class="ir_contact_block">
+                                <div class="ir_contact_label" data-i18n="ir_contact_address_label">ADDRESS</div>
+                                <div class="ir_contact_val" data-i18n="ir_contact_address_val">
+                                    King Fahd Road, Riyadh, KSA
+                                </div>
+                            </div>
+
+                            <div class="ir_contact_block">
+                                <div class="ir_contact_label" data-i18n="ir_contact_hours_label">OFFICE HOURS</div>
+                                <div class="ir_contact_val" data-i18n="ir_contact_hours_val">
+                                    Sunday–Thursday · 08:00–17:00
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right: Schedule a Meeting Form -->
+                    <div class="col-12 col-lg-8">
+                        <div class="ir_form_card">
+                            <h3 class="ir_form_title" data-i18n="ir_meeting_title">Schedule a Meeting</h3>
+                            <p class="ir_form_sub" data-i18n="ir_meeting_desc">Tell our Investor Relations team how we
+                                can help.</p>
+
+                            <form
+                                onsubmit="event.preventDefault(); alert('Thank you! Your meeting request has been submitted.');">
+                                <div class="row g-3 mb-3">
+                                    <div class="col-12 col-sm-6">
+                                        <label class="ir_field_label" data-i18n="ir_form_name_label">Name</label>
+                                        <input type="text" class="ir_input_field" placeholder="Your full name"
+                                            data-i18n-attr="placeholder:ir_form_name_ph" required>
+                                    </div>
+                                    <div class="col-12 col-sm-6">
+                                        <label class="ir_field_label" data-i18n="ir_form_email_label">Email</label>
+                                        <input type="email" class="ir_input_field" placeholder="name@company.com"
+                                            required>
+                                    </div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="ir_field_label" data-i18n="ir_form_msg_label">Message</label>
+                                    <textarea class="ir_textarea_field"
+                                        placeholder="How can our Investor Relations team help?"
+                                        data-i18n-attr="placeholder:ir_form_msg_ph" required></textarea>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="ir_field_label" data-i18n="ir_form_date_label">Preferred date</label>
+                                    <input type="text" class="ir_input_field" placeholder="DD / MM / YYYY"
+                                        data-i18n-attr="placeholder:ir_form_date_ph">
+                                </div>
+
+                                <div>
+                                    <button type="submit" class="btn_ir_submit">
+                                        <span data-i18n="ir_form_submit">SUBMIT MEETING REQUEST</span>
+                                        <i class="bi bi-arrow-right"></i>
+                                    </button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta_work_section" id="contact_cta">
+        <div class="cta_bg_overlay"></div>
+        <div class="container cta_container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-lg-8 cta_content_col" data-aos="fade-up" data-aos-duration="850">
+                    <!-- Tagline -->
+                    <span class="cta_tagline" data-i18n="cta_tagline">LET'S WORK TOGETHER</span>
+
+                    <!-- Main Heading -->
+                    <h2 class="cta_main_title" data-i18n="cta_title">
+                        Ready to Find the<br><span class="highlight_text">Right Solution?</span>
+                    </h2>
+
+                    <!-- Subtitle Paragraph -->
+                    <p class="cta_sub_desc" data-i18n="cta_desc">
+                        Talk to our team about your equipment, service or project requirements.
+                    </p>
+
+                    <!-- CTA Button Group -->
+                    <div class="cta_buttons_wrap d-flex justify-content-center align-items-center flex-wrap gap-3">
+                        <a href="index.html#contact" class="btn_cta_primary" data-i18n="cta_btn_quote">
+                            REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="index.html#contact" class="btn_cta_secondary" data-i18n="cta_btn_contact">
+                            CONTACT US <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer_section" id="contact">
+        <!-- Tier 1: Main Navigation & Links Grid -->
+        <div class="footer_links_tier">
+            <div class="container footer_container">
+                <div class="row g-4 g-lg-5 footer_links_row">
+                    <!-- Column 1: Main Pages -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="50">
+                        <h4 class="footer_col_title" data-i18n="footer_col_main">MAIN PAGES</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="index.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_home">Home</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="about.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_about">About Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="services.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_services">Services</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="products.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_products">Products</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#projects" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_projects">Projects</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="clients.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_clients">Our Clients</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="brands.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_brands">Brands</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#contact" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_contact">Contact Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Investor Relations & Corporate -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_investors">INVESTOR RELATIONS</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_investors">Investor Relations</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="company-overview.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_overview">Company Overview</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="financial-information.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_financial">Financial Information</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="corporate-governance.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_ir_governance">Corporate Governance</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html#announcements" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_tadawul">Tadawul Announcements</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_corporate">CORPORATE</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_careers">Careers</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_news">News</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_blog">Blog</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Resources & Legal -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="150">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_resources">RESOURCES</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="product-listing.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_prod_search">Product
+                                            Search</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_quote">Request a
+                                            Quote</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_catalogues">Download
+                                            Catalogues</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text"
+                                            data-i18n="footer_link_datasheets">Datasheets</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_legal">LEGAL</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_privacy">Privacy & PDPL
+                                            Policy</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_terms">Terms &
+                                            Conditions</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Contact -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="200">
+                        <h4 class="footer_col_title" data-i18n="footer_col_contact">CONTACT</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_email">info@serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="https://serviceequipment.com.sa" target="_blank" rel="noopener"
+                                    class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_website">serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 2: Blue Information Bar -->
+        <div class="footer_info_tier">
+            <div class="container footer_info_container">
+                <div class="row align-items-center gy-4 footer_info_row">
+                    <!-- Brand summary (Left) -->
+                    <div class="col-12 col-lg-4 footer_brand_summary_col">
+                        <div class="footer_brand_logo_wrap mb-2">
+                            <img src="assets/imgs/Logo.png"
+                                onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                                alt="Service Equipment Co." class="footer_logo_img">
+                        </div>
+                        <p class="footer_brand_desc" data-i18n="footer_brand_desc">
+                            Advanced equipment, integrated solutions and reliable support for businesses across Saudi
+                            Arabia.
+                        </p>
+                    </div>
+
+                    <!-- Metadata Grid (Right) -->
+                    <div class="col-12 col-lg-8 footer_meta_grid_col">
+                        <div class="row g-3 g-md-0 footer_meta_row">
+                            <!-- Info 1: Contact -->
+                            <div class="col-12 col-md-3 footer_meta_item">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_contact">CONTACT</h5>
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_meta_link"
+                                    data-i18n="footer_email">
+                                    info@serviceequipment.com.sa
+                                </a>
+                            </div>
+
+                            <!-- Info 2: Head Office -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_office">HEAD OFFICE</h5>
+                                <p class="footer_meta_text" data-i18n="footer_office_address">
+                                    Jeddah, Al Sulaymaniyah, King Abdullah Road
+                                </p>
+                            </div>
+
+                            <!-- Info 3: Locations -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_locations">LOCATIONS</h5>
+                                <ul class="footer_locations_list">
+                                    <li data-i18n="footer_loc_jeddah">&bull; Jeddah</li>
+                                    <li data-i18n="footer_loc_dammam">&bull; Dammam</li>
+                                    <li data-i18n="footer_loc_riyadh">&bull; Riyadh</li>
+                                </ul>
+                            </div>
+
+                            <!-- Info 4: Working Hours -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_hours">WORKING HOURS</h5>
+                                <p class="footer_meta_text" data-i18n="footer_hours_val">
+                                    Sun-Thu: 8:00am-5:00pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 3: Bottom Copyright & Legal Bar -->
+        <div class="footer_bottom_tier">
+            <div class="container footer_bottom_container">
+                <div class="row align-items-center gy-3 footer_bottom_row">
+                    <div class="col-12 col-md-5 footer_bottom_col footer_copy_col">
+                        <p class="footer_copyright_text" data-i18n="footer_copyright">
+                            &copy; 2026 Service Equipment Co. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4 footer_bottom_col text-md-center footer_legal_col">
+                        <div class="footer_bottom_legal_wrap">
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_privacy">Privacy Policy</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_terms">Terms & Conditions</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_pdpl">PDPL</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 footer_bottom_col text-md-end footer_lang_col">
+                        <button type="button" class="footer_lang_btn" id="footerLangBtn" data-i18n="footer_lang_label">
+                            EN | العربية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back_to_top_btn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.2.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+        </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Language Translation Script -->
+    <script src="assets/js/language.js"></script>
+
+    <!-- Custom Main Script -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
