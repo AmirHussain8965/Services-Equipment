@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- Character Set & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title data-i18n="clients_page_title">Our Clients | Service Equipment Co.</title>
+    <meta name="description"
+        content="Trusted by leading brands across Saudi Arabia. SEC provides high-performance workshop equipment and dependable lifecycle support for automotive, fleet, and industrial leaders.">
+    <meta name="keywords"
+        content="SEC clients, workshop equipment clients, automotive clients Saudi Arabia, fleet partners, industrial equipment partners, Service Equipment Co">
+    <meta name="author" content="Service Equipment Co.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Our Clients | Service Equipment Co.">
+    <meta property="og:description"
+        content="Trusted by leading brands across Saudi Arabia. SEC provides high-performance workshop equipment and dependable lifecycle support.">
+    <meta property="og:image" content="assets/imgs/Hero_bg.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Our Clients | Service Equipment Co.">
+    <meta name="twitter:description"
+        content="Trusted by leading brands across Saudi Arabia. SEC provides high-performance workshop equipment and dependable lifecycle support.">
+    <meta name="twitter:image" content="assets/imgs/Hero_bg.png">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/imgs/Favicon.svg" type="image/svg+xml">
+
+    <!-- Bootstrap 5.2.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+    <header class="header_section" id="header_section" data-aos="fade-down" data-aos-duration="800">
+        <div class="container header_container">
+            <div class="header_inner_row">
+
+                <!-- Brand Logo (Left in LTR / Right in RTL) -->
+                <div class="brand_col">
+                    <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                        <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                            alt="Service Equipment Co. Logo" class="brand_logo_img">
+                    </a>
+                </div>
+
+                <!-- Center Floating Navigation Island -->
+                <div class="nav_island_wrapper d-none d-lg-flex">
+                    <nav class="nav_island" aria-label="Main Navigation">
+                        <ul class="nav_menu_list">
+                            <li class="nav_menu_item">
+                                <a href="index.html" class="nav_menu_link" data-i18n="nav_home">Home</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="about.html" class="nav_menu_link" data-i18n="nav_about">About</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="services.html" class="nav_menu_link" data-i18n="nav_services">Services</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="products.html" class="nav_menu_link" data-i18n="nav_products">Products</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="clients.html" class="nav_menu_link active" data-i18n="nav_clients">Clients</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="brands.html" class="nav_menu_link" data-i18n="nav_brands">Brands</a>
+                            </li>
+                            <li class="nav_menu_item nav_dropdown_item">
+                                <a href="investor-relations.html" class="nav_menu_link nav_dropdown_toggle"><span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i></a>
+                                <ul class="nav_dropdown_menu">
+                                    <li><a href="investor-relations.html" class="nav_dropdown_link" data-i18n="nav_investors">Investor Relations</a></li>
+                                    <li><a href="company-overview.html" class="nav_dropdown_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                                    <li><a href="financial-information.html" class="nav_dropdown_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                                    <li><a href="corporate-governance.html" class="nav_dropdown_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="index.html#contact" class="nav_menu_link" data-i18n="nav_contact">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Right Action Buttons (Search & Dual Language Switcher) -->
+                <div class="actions_col">
+                    <!-- Search Trigger Button -->
+                    <button type="button" class="action_btn_icon" id="searchTriggerBtn" aria-label="Search"
+                        data-i18n-attr="aria-label:search_aria" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Language Switcher Button -->
+                    <button type="button" class="action_btn_pill" id="langToggleBtn" aria-label="Change Language">
+                        <i class="bi bi-globe"></i>
+                        <span class="lang_switch_text" data-i18n="lang_code">EN</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggler (Hamburger) -->
+                    <button class="navbar_toggler_btn d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileNavOffcanvas" aria-controls="mobileNavOffcanvas"
+                        aria-label="Toggle navigation">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+    <!-- Mobile Offcanvas Menu (Clean Slide-in Navigation for Smartphones & Tablets) -->
+    <div class="offcanvas offcanvas_custom offcanvas-start" tabindex="-1" id="mobileNavOffcanvas"
+        aria-labelledby="mobileNavLabel">
+        <div class="offcanvas-header offcanvas_header_custom">
+            <h5 class="offcanvas-title" id="mobileNavLabel">
+                <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                    alt="Service Equipment Co." class="brand_logo_img">
+            </h5>
+            <button type="button" class="btn_close_custom" data-bs-dismiss="offcanvas" aria-label="Close">
+                <i class="bi bi-x-lg"></i>
+            </button>
+        </div>
+        <div class="offcanvas-body offcanvas_body_custom">
+            <ul class="mobile_nav_list">
+                <li class="mobile_nav_item">
+                    <a href="index.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_home">Home</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="about.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_about">About</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="services.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_services">Services</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="products.html" class="mobile_nav_link active" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_products">Products</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="clients.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_clients">Clients</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="brands.html" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_brands">Brands</a>
+                </li>
+                <li class="mobile_nav_item mobile_dropdown_item">
+                    <a href="javascript:void(0)" class="mobile_nav_link mobile_dropdown_toggle d-flex justify-content-between align-items-center" data-bs-toggle="collapse" data-bs-target="#mobileIrMenu" aria-expanded="false">
+                        <span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <div class="collapse " id="mobileIrMenu">
+                        <ul class="mobile_sub_list">
+                            <li><a href="investor-relations.html" class="mobile_sub_link" data-i18n="nav_investors">Investor Relations</a></li>
+                            <li><a href="company-overview.html" class="mobile_sub_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                            <li><a href="financial-information.html" class="mobile_sub_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                            <li><a href="corporate-governance.html" class="mobile_sub_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="index.html#contact" class="mobile_nav_link" data-bs-dismiss="offcanvas"
+                        data-i18n="nav_contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+    <!-- Search Modal Component -->
+    <div class="modal fade modal_custom" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal_content_custom">
+                <div class="modal-header modal_header_custom border-0">
+                    <h5 class="modal-title" id="searchModalLabel" data-i18n="search_aria">Search</h5>
+                    <button type="button" class="btn_close_custom" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <div class="modal-body modal_body_custom">
+                    <form class="search_form" onsubmit="event.preventDefault();">
+                        <div class="search_input_wrap">
+                            <i class="bi bi-search search_form_icon"></i>
+                            <input type="search" class="search_input_field"
+                                placeholder="Search products, equipment, solutions..." aria-label="Search site content">
+                            <button type="submit" class="search_submit_btn">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         Section 1: Clients Hero Section
+         ========================================================================== -->
+    <div class="heroside_padding">
+        <section class="clients_hero_section" id="hero_section">
+            <div class="clients_hero_overlay"></div>
+            <div class="container clients_hero_container">
+                <div class="row align-items-center">
+                    <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-duration="1000">
+
+                        <!-- Glassmorphic Capsule Badge -->
+                        <div class="about_hero_badge_pill">
+                            <span class="hero_pill_badge" data-i18n="clients_hero_badge">OUR CLIENTS</span>
+                        </div>
+
+                        <!-- Fluid Main Heading -->
+                        <h1 class="clients_hero_title">
+                            <span data-i18n="clients_hero_title_p1">Trusted by Leading Brands</span>
+                            <span class="highlight_text" data-i18n="clients_hero_title_highlight">Across</span>
+                            <span data-i18n="clients_hero_title_p2">Saudi Arabia</span>
+                        </h1>
+
+                        <!-- Hero Narrative Description -->
+                        <p class="clients_hero_desc" data-i18n="clients_hero_desc">
+                            From mobility and automotive rental leaders to major industrial and national partners, SEC
+                            is
+                            proud to support businesses across the Kingdom with reliable equipment and dependable
+                            service.
+                        </p>
+
+                        <!-- Dual Action Buttons -->
+                        <div class="about_hero_actions d-flex flex-wrap gap-3">
+                            <a href="#contact_cta" class="btn_primary_custom" data-i18n="clients_hero_btn_quote">
+                                REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                            </a>
+                            <a href="index.html#contact" class="btn_outline_custom"
+                                data-i18n="clients_hero_btn_contact">
+                                CONTACT US <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================================================================
+         Section 2: Partners Who Trust Our Equipment (Sectors Grid)
+         ========================================================================== -->
+    <section class="clients_partners_section" id="partners_section">
+        <div class="container">
+
+            <!-- Section Intro Header -->
+            <div class="clients_section_header" data-aos="fade-up">
+                <span class="clients_pill_badge" data-i18n="clients_partners_badge">OUR CLIENTS</span>
+                <h2 class="clients_main_title">
+                    <span data-i18n="clients_partners_title_p1">Partners Who Trust Our</span>
+                    <span class="highlight_text" data-i18n="clients_partners_title_highlight">Equipment</span>
+                </h2>
+                <p class="clients_intro_desc" data-i18n="clients_partners_desc">
+                    Providing premium workshop systems, car lifts, and diagnostic lines to the Kingdom's premier
+                    automotive, transport, and rental leaders.
+                </p>
+            </div>
+
+            <!-- Group 1: Public Sector & Fleet/Trading -->
+            <div class="row g-4 mb-4">
+                <!-- Sector 1: Public Sector -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="client_sector_card">
+                        <div class="client_sector_header">
+                            <h3 class="client_sector_title">
+                                <span data-i18n="client_sec_public_p1">PUBLIC</span>
+                                <span class="highlight_text" data-i18n="client_sec_public_highlight">SECTOR</span>
+                            </h3>
+                        </div>
+                        <div class="client_logos_grid">
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand1.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand2.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand3.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand4.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand5.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand6.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand7.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand8.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand9.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand10.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand11.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sector 2: Fleet & Trading -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="client_sector_card">
+                        <div class="client_sector_header">
+                            <h3 class="client_sector_title">
+                                <span data-i18n="client_sec_fleet_p1">FLEET &</span>
+                                <span class="highlight_text" data-i18n="client_sec_fleet_highlight">TRADING</span>
+                            </h3>
+                        </div>
+                        <div class="client_logos_grid">
+
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand12.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand13.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand14.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand15.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand16.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand17.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand18.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand19.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand20.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand21.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand22.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand23.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Group 2: Oil & Lubricants & Tire Sector -->
+            <div class="row g-4 mb-4">
+                <!-- Sector 3: Oil & Lubricants -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="client_sector_card">
+                        <div class="client_sector_header">
+                            <h3 class="client_sector_title">
+                                <span data-i18n="client_sec_oil_p1">OIL &</span>
+                                <span class="highlight_text" data-i18n="client_sec_oil_highlight">LUBRICANTS</span>
+                            </h3>
+                        </div>
+                        <div class="client_logos_grid">
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand24.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand25.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand26.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand27.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand28.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand29.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand30.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+
+                            <div class="client_logo_box grid_col_center">
+                                <img src="assets/clinets_brands/cli_brand31.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand32.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand33.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sector 4: Tire Sector -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="client_sector_card">
+                        <div class="client_sector_header">
+                            <h3 class="client_sector_title">
+                                <span data-i18n="client_sec_tire_p1">TIRE</span>
+                                <span class="highlight_text" data-i18n="client_sec_tire_highlight">SECTOR</span>
+                            </h3>
+                        </div>
+                        <div class="client_logos_grid">
+
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand34.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand35.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand36.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand37.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand38.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand39.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+
+                            <div class="client_logo_box grid_col_center">
+                                <img src="assets/clinets_brands/cli_brand40.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Group 3: Automotive Sector & Gas Stations -->
+            <div class="row g-4 mb-4">
+                <!-- Sector 5: Automotive Sector -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="client_sector_card">
+                        <div class="client_sector_header">
+                            <h3 class="client_sector_title">
+                                <span data-i18n="client_sec_auto_p1">AUTOMOTIVE</span>
+                                <span class="highlight_text" data-i18n="client_sec_auto_highlight">SECTOR</span>
+                            </h3>
+                        </div>
+                        <div class="client_logos_grid">
+
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand41.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand42.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand43.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand44.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand45.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand46.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand47.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand48.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand49.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand50.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand51.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand52.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand53.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand54.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand55.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand56.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand57.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand58.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand59.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand60.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand61.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sector 6: Gas Stations -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="client_sector_card">
+                        <div class="client_sector_header">
+                            <h3 class="client_sector_title">
+                                <span data-i18n="client_sec_gas_p1">GAS</span>
+                                <span class="highlight_text" data-i18n="client_sec_gas_highlight">STATIONS</span>
+                            </h3>
+                        </div>
+                        <div class="client_logos_grid">
+
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand62.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand62.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand63.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand64.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand65.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand66.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand67.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand68.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand69.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand70.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand71.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand72.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand73.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand74.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand75.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand76.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand77.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand78.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand79.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand80.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand81.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand82.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand83.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand84.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand85.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand86.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand88.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand89.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand90.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Group 4: Trading & Manufacturing (Centered) -->
+            <div class="row g-4 justify-content-center">
+                <!-- Sector 7: Trading & Manufacturing -->
+                <div class="col-12 col-lg-8" data-aos="fade-up" data-aos-delay="100">
+                    <div class="client_sector_card">
+                        <div class="client_sector_header">
+                            <h3 class="client_sector_title">
+                                <span data-i18n="client_sec_manuf_p1">TRADING &</span>
+                                <span class="highlight_text" data-i18n="client_sec_manuf_highlight">MANUF</span>
+                            </h3>
+                        </div>
+                        <div class="client_logos_grid">
+
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand91.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand92.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box">
+                                <img src="assets/clinets_brands/cli_brand93.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+
+                        <div class="client_logos_row_center">
+                            <div class="client_logo_box client_logo_box_fixed">
+                                <img src="assets/clinets_brands/cli_brand94.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                            <div class="client_logo_box client_logo_box_fixed">
+                                <img src="assets/clinets_brands/cli_brand95.png" alt="Client Logo"
+                                    class="client_logo_img">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta_work_section" id="contact_cta">
+        <div class="cta_bg_overlay"></div>
+        <div class="container cta_container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-lg-8 cta_content_col" data-aos="fade-up" data-aos-duration="850">
+                    <!-- Tagline -->
+                    <span class="cta_tagline" data-i18n="cta_tagline">LET'S WORK TOGETHER</span>
+
+                    <!-- Main Heading -->
+                    <h2 class="cta_main_title" data-i18n="cta_title">
+                        Ready to Find the<br><span class="highlight_text">Right Solution?</span>
+                    </h2>
+
+                    <!-- Subtitle Paragraph -->
+                    <p class="cta_sub_desc" data-i18n="cta_desc">
+                        Talk to our team about your equipment, service or project requirements.
+                    </p>
+
+                    <!-- CTA Button Group -->
+                    <div class="cta_buttons_wrap d-flex justify-content-center align-items-center flex-wrap gap-3">
+                        <a href="index.html#contact" class="btn_cta_primary" data-i18n="cta_btn_quote">
+                            REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="index.html#contact" class="btn_cta_secondary" data-i18n="cta_btn_contact">
+                            CONTACT US <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer class="footer_section" id="contact">
+        <!-- Tier 1: Main Navigation & Links Grid -->
+        <div class="footer_links_tier">
+            <div class="container footer_container">
+                <div class="row g-4 g-lg-5 footer_links_row">
+                    <!-- Column 1: Main Pages -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="50">
+                        <h4 class="footer_col_title" data-i18n="footer_col_main">MAIN PAGES</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="index.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_home">Home</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="about.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_about">About Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="services.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_services">Services</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="products.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_products">Products</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#projects" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_projects">Projects</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="clients.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_clients">Our Clients</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="brands.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_brands">Brands</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#contact" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_contact">Contact Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Investor Relations & Corporate -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_investors">INVESTOR RELATIONS</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_investors">Investor Relations</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="company-overview.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_overview">Company Overview</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="financial-information.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_financial">Financial Information</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="corporate-governance.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_ir_governance">Corporate Governance</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html#announcements" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_tadawul">Tadawul Announcements</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_corporate">CORPORATE</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_careers">Careers</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_news">News</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_blog">Blog</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Resources & Legal -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="150">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_resources">RESOURCES</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="product-listing.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_prod_search">Product
+                                            Search</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_quote">Request a
+                                            Quote</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_catalogues">Download
+                                            Catalogues</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text"
+                                            data-i18n="footer_link_datasheets">Datasheets</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_legal">LEGAL</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_privacy">Privacy & PDPL
+                                            Policy</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_terms">Terms &
+                                            Conditions</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Contact -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="200">
+                        <h4 class="footer_col_title" data-i18n="footer_col_contact">CONTACT</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_email">info@serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="https://serviceequipment.com.sa" target="_blank" rel="noopener"
+                                    class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_website">serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 2: Blue Information Bar -->
+        <div class="footer_info_tier">
+            <div class="container footer_info_container">
+                <div class="row align-items-center gy-4 footer_info_row">
+                    <!-- Brand summary (Left) -->
+                    <div class="col-12 col-lg-4 footer_brand_summary_col">
+                        <div class="footer_brand_logo_wrap mb-2">
+                            <img src="assets/imgs/Logo.png"
+                                onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                                alt="Service Equipment Co." class="footer_logo_img">
+                        </div>
+                        <p class="footer_brand_desc" data-i18n="footer_brand_desc">
+                            Advanced equipment, integrated solutions and reliable support for businesses across Saudi
+                            Arabia.
+                        </p>
+                    </div>
+
+                    <!-- Metadata Grid (Right) -->
+                    <div class="col-12 col-lg-8 footer_meta_grid_col">
+                        <div class="row g-3 g-md-0 footer_meta_row">
+                            <!-- Info 1: Contact -->
+                            <div class="col-12 col-md-3 footer_meta_item">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_contact">CONTACT</h5>
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_meta_link"
+                                    data-i18n="footer_email">
+                                    info@serviceequipment.com.sa
+                                </a>
+                            </div>
+
+                            <!-- Info 2: Head Office -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_office">HEAD OFFICE</h5>
+                                <p class="footer_meta_text" data-i18n="footer_office_address">
+                                    Jeddah, Al Sulaymaniyah, King Abdullah Road
+                                </p>
+                            </div>
+
+                            <!-- Info 3: Locations -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_locations">LOCATIONS</h5>
+                                <ul class="footer_locations_list">
+                                    <li data-i18n="footer_loc_jeddah">&bull; Jeddah</li>
+                                    <li data-i18n="footer_loc_dammam">&bull; Dammam</li>
+                                    <li data-i18n="footer_loc_riyadh">&bull; Riyadh</li>
+                                </ul>
+                            </div>
+
+                            <!-- Info 4: Working Hours -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_hours">WORKING HOURS</h5>
+                                <p class="footer_meta_text" data-i18n="footer_hours_val">
+                                    Sun-Thu: 8:00am-5:00pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 3: Bottom Copyright & Legal Bar -->
+        <div class="footer_bottom_tier">
+            <div class="container footer_bottom_container">
+                <div class="row align-items-center gy-3 footer_bottom_row">
+                    <div class="col-12 col-md-5 footer_bottom_col footer_copy_col">
+                        <p class="footer_copyright_text" data-i18n="footer_copyright">
+                            &copy; 2026 Service Equipment Co. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4 footer_bottom_col text-md-center footer_legal_col">
+                        <div class="footer_bottom_legal_wrap">
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_privacy">Privacy Policy</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_terms">Terms & Conditions</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_pdpl">PDPL</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 footer_bottom_col text-md-end footer_lang_col">
+                        <button type="button" class="footer_lang_btn" id="footerLangBtn" data-i18n="footer_lang_label">
+                            EN | العربية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back_to_top_btn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.2.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+        </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Language Translation Script -->
+    <script src="assets/js/language.js"></script>
+
+    <!-- Custom Main Script -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

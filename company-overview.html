@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- Character Set & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title data-i18n="cov_page_title">Company Overview | Service Equipment Co.</title>
+    <meta name="description"
+        content="A Saudi industrial partner delivering equipment, integrated solutions and dependable lifecycle support since 1980.">
+    <meta name="keywords"
+        content="Company Overview, SEC history, governance framework, industrial equipment Saudi Arabia, workshop solutions">
+    <meta name="author" content="Service Equipment Co.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Company Overview | Service Equipment Co.">
+    <meta property="og:description"
+        content="A Saudi industrial partner delivering equipment, integrated solutions and dependable lifecycle support since 1980.">
+    <meta property="og:image" content="assets/imgs/hero-bg.jpg">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Company Overview | Service Equipment Co.">
+    <meta name="twitter:description"
+        content="A Saudi industrial partner delivering equipment, integrated solutions and dependable lifecycle support since 1980.">
+    <meta name="twitter:image" content="assets/imgs/hero-bg.jpg">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/imgs/Favicon.svg" type="image/svg+xml">
+
+    <!-- Bootstrap 5.2.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================================================
+       Header Navigation Bar
+       ========================================================================== -->
+    <header class="header_section" id="header_section" data-aos="fade-down" data-aos-duration="800">
+        <div class="container header_container">
+            <div class="header_inner_row">
+
+                <!-- Brand Logo (Left in LTR / Right in RTL) -->
+                <div class="brand_col">
+                    <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                        <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                            alt="Service Equipment Co. Logo" class="brand_logo_img">
+                    </a>
+                </div>
+
+                <!-- Center Floating Navigation Island -->
+                <div class="nav_island_wrapper d-none d-lg-flex">
+                    <nav class="nav_island" aria-label="Main Navigation">
+                        <ul class="nav_menu_list">
+                            <li class="nav_menu_item">
+                                <a href="index.html" class="nav_menu_link" data-i18n="nav_home">Home</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="about.html" class="nav_menu_link" data-i18n="nav_about">About</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="products.html" class="nav_menu_link" data-i18n="nav_products">Products</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="services.html" class="nav_menu_link" data-i18n="nav_services">Services</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="clients.html" class="nav_menu_link" data-i18n="nav_clients">Clients</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="brands.html" class="nav_menu_link" data-i18n="nav_brands">Brands</a>
+                            </li>
+                            <li class="nav_menu_item nav_dropdown_item">
+                                <a href="investor-relations.html" class="nav_menu_link active nav_dropdown_toggle"><span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i></a>
+                                <ul class="nav_dropdown_menu">
+                                    <li><a href="investor-relations.html" class="nav_dropdown_link" data-i18n="nav_investors">Investor Relations</a></li>
+                                    <li><a href="company-overview.html" class="nav_dropdown_link active" data-i18n="nav_ir_overview">Company Overview</a></li>
+                                    <li><a href="financial-information.html" class="nav_dropdown_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                                    <li><a href="corporate-governance.html" class="nav_dropdown_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="index.html#contact" class="nav_menu_link" data-i18n="nav_contact">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Right Action Buttons (Search & Dual Language Switcher) -->
+                <div class="actions_col">
+                    <!-- Search Trigger Button -->
+                    <button type="button" class="action_btn_icon" id="searchTriggerBtn" aria-label="Search"
+                        data-i18n-attr="aria-label:search_aria" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Language Switcher Button -->
+                    <button type="button" class="action_btn_pill" id="langToggleBtn" aria-label="Change Language">
+                        <i class="bi bi-globe"></i>
+                        <span class="lang_switch_text" data-i18n="lang_code">EN</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggler (Hamburger) -->
+                    <button class="navbar_toggler_btn d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileNavOffcanvas" aria-controls="mobileNavOffcanvas"
+                        aria-label="Toggle navigation">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Offcanvas Menu -->
+    <div class="offcanvas offcanvas_custom offcanvas-start" tabindex="-1" id="mobileNavOffcanvas"
+        aria-labelledby="mobileNavLabel">
+        <div class="offcanvas-header mobile_nav_header">
+            <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                    alt="Service Equipment Co. Logo" class="brand_logo_img">
+            </a>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body mobile_nav_body">
+            <ul class="mobile_nav_list">
+                <li class="mobile_nav_item">
+                    <a href="index.html" class="mobile_nav_link" data-i18n="nav_home">Home</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="about.html" class="mobile_nav_link" data-i18n="nav_about">About</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="products.html" class="mobile_nav_link" data-i18n="nav_products">Products</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="services.html" class="mobile_nav_link" data-i18n="nav_services">Services</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="clients.html" class="mobile_nav_link" data-i18n="nav_clients">Clients</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="brands.html" class="mobile_nav_link" data-i18n="nav_brands">Brands</a>
+                </li>
+                <li class="mobile_nav_item mobile_dropdown_item">
+                    <a href="javascript:void(0)" class="mobile_nav_link mobile_dropdown_toggle d-flex justify-content-between align-items-center active" data-bs-toggle="collapse" data-bs-target="#mobileIrMenu" aria-expanded="true">
+                        <span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <div class="collapse show" id="mobileIrMenu">
+                        <ul class="mobile_sub_list">
+                            <li><a href="investor-relations.html" class="mobile_sub_link" data-i18n="nav_investors">Investor Relations</a></li>
+                            <li><a href="company-overview.html" class="mobile_sub_link active" data-i18n="nav_ir_overview">Company Overview</a></li>
+                            <li><a href="financial-information.html" class="mobile_sub_link" data-i18n="nav_ir_financials">Financial Information</a></li>
+                            <li><a href="corporate-governance.html" class="mobile_sub_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="index.html#contact" class="mobile_nav_link" data-i18n="nav_contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       1. Hero Section
+       ========================================================================== -->
+    <div class="heroside_padding">
+        <section class="cov_hero_section" id="hero">
+            <!-- <div class="cov_hero_overlay"></div> -->
+            <div class="container">
+                <div class="cov_hero_container">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-8" data-aos="fade-up" data-aos-duration="900">
+                            <div class="cov_hero_badge" data-i18n="cov_hero_badge">Company Overview</div>
+                            <h1 class="cov_hero_title">
+                                <span data-i18n="cov_hero_title_p1">Company</span> <span class="highlight_text"
+                                    data-i18n="cov_hero_title_highlight">Overview</span>
+                            </h1>
+                            <p class="cov_hero_desc" data-i18n="cov_hero_desc">
+                                A Saudi industrial partner delivering equipment, integrated solutions and dependable
+                                lifecycle support since 1980.
+                            </p>
+                            <div class="cov_hero_actions">
+                                <a href="index.html#contact" class="btn_cta_primary" data-i18n="cov_hero_btn_quote">
+                                    REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                                </a>
+                                <a href="index.html#contact" class="btn_cta_secondary" data-i18n="cov_hero_btn_contact">
+                                    CONTACT US <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================================================================
+       2. About SEC & Business History
+       ========================================================================== -->
+    <section class="cov_about_section" id="about_sec">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row" data-aos="fade-up" data-aos-duration="800">
+                <div class="col-12">
+                    <div class="cov_badge" data-i18n="cov_about_badge">ABOUT SEC</div>
+                    <h2 class="cov_title">
+                        <span data-i18n="cov_about_title_p1">About the</span> <span class="highlight_text"
+                            data-i18n="cov_about_title_highlight">Company</span>
+                    </h2>
+                    <p class="cov_subtitle" data-i18n="cov_about_desc">
+                        More than four decades of industry experience, technical capability and trusted partnerships.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2 Columns: Image & History Content -->
+            <div class="row align-items-center gy-4 mt-2">
+                <div class="col-12 col-lg-5" data-aos="fade-right" data-aos-duration="850">
+                    <div class="cov_history_img_wrap">
+                        <img src="assets/imgs/overview_history.jpg" alt="SEC Business History" class="cov_history_img">
+                    </div>
+                </div>
+                <div class="col-12 col-lg-7 cov_history_col" data-aos="fade-left" data-aos-duration="850">
+                    <div class="cov_badge" data-i18n="cov_history_badge">OUR BUSINESS HISTORY</div>
+                    <h3 class="cov_history_title">
+                        <span data-i18n="cov_history_title_p1">Built on service. Growing through integrated</span> <span
+                            class="highlight_text" data-i18n="cov_history_title_highlight">solutions.</span>
+                    </h3>
+                    <p class="cov_history_p" data-i18n="cov_history_p1">
+                        Service Equipment Company (SEC) was established in 1980 to meet the growing demand created by
+                        the Kingdom’s rapid industrial development. What began as an equipment supply business has
+                        evolved into an integrated solutions partner serving workshops, service centers, fuel stations
+                        and industrial facilities.
+                    </p>
+                    <p class="cov_history_p" data-i18n="cov_history_p2">
+                        Today, SEC combines established international brands with local engineering, installation,
+                        training, maintenance and after-sales support—helping customers improve safety, uptime and
+                        performance.
+                    </p>
+                    <div class="cov_stat_row">
+                        <div class="cov_stat_card">
+                            <div class="cov_stat_val" data-i18n="cov_stat1_val">1980</div>
+                            <div class="cov_stat_label" data-i18n="cov_stat1_label">Established</div>
+                        </div>
+                        <div class="cov_stat_card cov_highlight_stat">
+                            <div class="cov_stat_val" data-i18n="cov_stat2_val">46+</div>
+                            <div class="cov_stat_label" data-i18n="cov_stat2_label">Years of experience</div>
+                        </div>
+                        <div class="cov_stat_card">
+                            <div class="cov_stat_val" data-i18n="cov_stat3_val">50+</div>
+                            <div class="cov_stat_label" data-i18n="cov_stat3_label">Technical specialists</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       3. Governance Framework Section
+       ========================================================================== -->
+    <section class="cov_gov_section" id="governance_framework">
+        <div class="container">
+            <div class="cov_gov_container_card" data-aos="fade-up" data-aos-duration="900">
+                <!-- Header Inside Container -->
+                <div class="cov_gov_card_header">
+                    <div class="cov_badge" data-i18n="cov_gov_badge">GOVERNANCE</div>
+                    <h2 class="cov_title">
+                        <span data-i18n="cov_gov_title_p1">Governance</span> <span class="highlight_text"
+                            data-i18n="cov_gov_title_highlight">Framework</span>
+                    </h2>
+                    <p class="cov_subtitle mb-0" data-i18n="cov_gov_desc">
+                        Our framework connects shareholder interests, board oversight and accountable management through
+                        clear decision rights and controls.
+                    </p>
+                </div>
+
+                <!-- Content Row -->
+                <div class="row align-items-stretch gy-4">
+                    <!-- Left Blue Highlight Box -->
+                    <div class="col-12 col-lg-4">
+                        <div class="cov_gov_box">
+                            <h3 class="cov_gov_box_title" data-i18n="cov_gov_box_title">Responsible leadership at every
+                                level</h3>
+                            <p class="cov_gov_box_p" data-i18n="cov_gov_box_p1">
+                                The General Assembly exercises core shareholder rights. The Board sets direction and
+                                oversees performance. Committees provide focused assurance, while executive management
+                                implements strategy within approved policies and delegated authorities.
+                            </p>
+                            <p class="cov_gov_box_p" data-i18n="cov_gov_box_p2">
+                                This structure is supported by transparent disclosure, risk management, internal
+                                controls and independent audit.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Right Org Tree Diagram -->
+                    <div class="col-12 col-lg-8">
+                        <div class="cov_tree_wrap">
+                            <!-- Tier 1: Shareholders' General Assembly -->
+                            <div class="cov_tree_node cov_node_assembly" data-i18n="cov_tree_assembly">
+                                Shareholders' General Assembly
+                            </div>
+                            <!-- Connector -->
+                            <div class="cov_tree_connector"></div>
+                            <!-- Tier 2: Board of Directors -->
+                            <div class="cov_tree_node cov_node_board" data-i18n="cov_tree_board">
+                                Board of Directors
+                            </div>
+                            <!-- Tier 3: 3 Cards -->
+                            <div class="cov_tree_row_3">
+                                <div class="cov_tree_node cov_node_audit" data-i18n="cov_tree_audit">Audit Committee
+                                </div>
+                                <div class="cov_tree_node cov_node_ceo" data-i18n="cov_tree_ceo">Chief Executive Officer
+                                </div>
+                                <div class="cov_tree_node cov_node_nom" data-i18n="cov_tree_nom">Nomination & Rewards
+                                </div>
+                            </div>
+                            <!-- Tier 4: 4 Cards -->
+                            <div class="cov_tree_row_4">
+                                <div class="cov_tree_node cov_node_fin" data-i18n="cov_tree_fin">Finance</div>
+                                <div class="cov_tree_node cov_node_ops" data-i18n="cov_tree_ops">Operations</div>
+                                <div class="cov_tree_node cov_node_com" data-i18n="cov_tree_com">Commercial</div>
+                                <div class="cov_tree_node cov_node_shared" data-i18n="cov_tree_shared">Shared Services
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       4. Company Objectives Section
+       ========================================================================== -->
+    <section class="cov_obj_section" id="objectives">
+        <div class="container">
+            <div class="row" data-aos="fade-up" data-aos-duration="800">
+                <div class="col-12">
+                    <div class="cov_badge" data-i18n="cov_obj_badge">OUR OBJECTIVES</div>
+                    <h2 class="cov_title">
+                        <span data-i18n="cov_obj_title_p1">Company</span> <span class="highlight_text"
+                            data-i18n="cov_obj_title_highlight">Objectives</span>
+                    </h2>
+                    <p class="cov_subtitle" data-i18n="cov_obj_desc">
+                        The priorities guiding SEC's next phase of growth.
+                    </p>
+                </div>
+            </div>
+
+            <div class="cov_obj_grid" data-aos="fade-up" data-aos-delay="100">
+                <div class="cov_obj_card">
+                    <h4 class="cov_obj_card_title" data-i18n="cov_obj1_title">Sustainable growth</h4>
+                    <p class="cov_obj_card_desc" data-i18n="cov_obj1_desc">Expand high-value solutions and partnerships
+                        across Saudi Arabia.</p>
+                </div>
+                <div class="cov_obj_card">
+                    <h4 class="cov_obj_card_title" data-i18n="cov_obj2_title">Customer excellence</h4>
+                    <p class="cov_obj_card_desc" data-i18n="cov_obj2_desc">Deliver reliable service throughout the
+                        equipment lifecycle.</p>
+                </div>
+                <div class="cov_obj_card">
+                    <h4 class="cov_obj_card_title" data-i18n="cov_obj3_title">Operational quality</h4>
+                    <p class="cov_obj_card_desc" data-i18n="cov_obj3_desc">Strengthen safety, quality and execution
+                        across every operation.</p>
+                </div>
+                <div class="cov_obj_card">
+                    <h4 class="cov_obj_card_title" data-i18n="cov_obj4_title">Local capability</h4>
+                    <p class="cov_obj_card_desc" data-i18n="cov_obj4_desc">Invest in people, technical skills and
+                        industrial localization.</p>
+                </div>
+                <div class="cov_obj_card">
+                    <h4 class="cov_obj_card_title" data-i18n="cov_obj5_title">Long-term value</h4>
+                    <p class="cov_obj_card_desc" data-i18n="cov_obj5_desc">Create resilient returns for shareholders and
+                        stakeholders.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. Our Mission Section
+       ========================================================================== -->
+    <section class="cov_mission_section" id="mission">
+        <div class="container">
+            <div class="cov_mission_banner" data-aos="fade-up" data-aos-duration="850">
+                <div class="cov_badge" data-i18n="cov_mission_badge">OUR MISSION</div>
+                <h2 class="cov_mission_title">
+                    <span data-i18n="cov_mission_title_p1">Enabling better</span> <span class="highlight_text"
+                        data-i18n="cov_mission_title_highlight">performance</span>
+                </h2>
+                <p class="cov_mission_desc" data-i18n="cov_mission_desc">
+                    To deliver high-quality equipment and integrated technical solutions with dependable service,
+                    specialist expertise and long-term support—helping our customers operate safely, efficiently and
+                    with confidence.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       6. LET'S WORK TOGETHER (CTA Section)
+       ========================================================================== -->
+    <section class="cta_work_section" id="contact_cta">
+        <div class="cta_bg_overlay"></div>
+        <div class="container cta_container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-lg-8 cta_content_col" data-aos="fade-up" data-aos-duration="850">
+                    <!-- Tagline -->
+                    <span class="cta_tagline" data-i18n="cta_tagline">LET'S WORK TOGETHER</span>
+
+                    <!-- Main Heading -->
+                    <h2 class="cta_main_title" data-i18n="cta_title">
+                        Ready to Find the<br><span class="highlight_text">Right Solution?</span>
+                    </h2>
+
+                    <!-- Subtitle Paragraph -->
+                    <p class="cta_sub_desc" data-i18n="cta_desc">
+                        Talk to our team about your equipment, service or project requirements.
+                    </p>
+
+                    <!-- CTA Button Group -->
+                    <div class="cta_buttons_wrap d-flex justify-content-center align-items-center flex-wrap gap-3">
+                        <a href="index.html#contact" class="btn_cta_primary" data-i18n="cta_btn_quote">
+                            REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="index.html#contact" class="btn_cta_secondary" data-i18n="cta_btn_contact">
+                            CONTACT US <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       7. Standard Footer Across All Pages
+       ========================================================================== -->
+    <footer class="footer_section" id="contact">
+        <!-- Tier 1: Main Navigation & Links Grid -->
+        <div class="footer_links_tier">
+            <div class="container footer_container">
+                <div class="row g-4 g-lg-5 footer_links_row">
+                    <!-- Column 1: Main Pages -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="50">
+                        <h4 class="footer_col_title" data-i18n="footer_col_main">MAIN PAGES</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="index.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_home">Home</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="about.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_about">About Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="services.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_services">Services</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="products.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_products">Products</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#projects" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_projects">Projects</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="clients.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_clients">Our Clients</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="brands.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_brands">Brands</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#contact" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_contact">Contact Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Investor Relations & Corporate -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_investors">INVESTOR RELATIONS</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_investors">Investor Relations</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="company-overview.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_overview">Company Overview</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="financial-information.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_financial">Financial Information</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="corporate-governance.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_ir_governance">Corporate Governance</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html#announcements" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_tadawul">Tadawul Announcements</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_corporate">CORPORATE</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_careers">Careers</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_news">News</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_blog">Blog</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Equipment & Technical Links -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="150">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_resources">RESOURCES</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="product-listing.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_prod_search">Product
+                                            Search</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_quote">Request a
+                                            Quote</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_catalogues">Download
+                                            Catalogues</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text"
+                                            data-i18n="footer_link_datasheets">Datasheets</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_legal">LEGAL</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_privacy">Privacy & PDPL
+                                            Policy</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_terms">Terms &
+                                            Conditions</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Contact & Social Info -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="200">
+                        <h4 class="footer_col_title" data-i18n="footer_col_contact">CONTACT</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_email">info@serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="https://serviceequipment.com.sa" target="_blank" rel="noopener"
+                                    class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_website">serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 2: Blue Information Bar -->
+        <div class="footer_info_tier">
+            <div class="container footer_info_container">
+                <div class="row align-items-center gy-4 footer_info_row">
+                    <!-- Brand summary (Left) -->
+                    <div class="col-12 col-lg-4 footer_brand_summary_col">
+                        <div class="footer_brand_logo_wrap mb-2">
+                            <img src="assets/imgs/Logo.png"
+                                onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                                alt="Service Equipment Co." class="footer_logo_img">
+                        </div>
+                        <p class="footer_brand_desc" data-i18n="footer_brand_desc">
+                            Advanced equipment, integrated solutions and reliable support for businesses across Saudi
+                            Arabia.
+                        </p>
+                    </div>
+
+                    <!-- Metadata Grid (Right) -->
+                    <div class="col-12 col-lg-8 footer_meta_grid_col">
+                        <div class="row g-3 g-md-0 footer_meta_row">
+                            <!-- Info 1: Contact -->
+                            <div class="col-12 col-md-3 footer_meta_item">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_contact">CONTACT</h5>
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_meta_link"
+                                    data-i18n="footer_email">
+                                    info@serviceequipment.com.sa
+                                </a>
+                            </div>
+
+                            <!-- Info 2: Head Office -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_office">HEAD OFFICE</h5>
+                                <p class="footer_meta_text" data-i18n="footer_office_address">
+                                    Jeddah, Al Sulaymaniyah, King Abdullah Road
+                                </p>
+                            </div>
+
+                            <!-- Info 3: Locations -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_locations">LOCATIONS</h5>
+                                <ul class="footer_locations_list">
+                                    <li data-i18n="footer_loc_jeddah">&bull; Jeddah</li>
+                                    <li data-i18n="footer_loc_dammam">&bull; Dammam</li>
+                                    <li data-i18n="footer_loc_riyadh">&bull; Riyadh</li>
+                                </ul>
+                            </div>
+
+                            <!-- Info 4: Working Hours -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_hours">WORKING HOURS</h5>
+                                <p class="footer_meta_text" data-i18n="footer_hours_val">
+                                    Sun-Thu: 8:00am-5:00pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 3: Bottom Copyright & Legal Bar -->
+        <div class="footer_bottom_tier">
+            <div class="container footer_bottom_container">
+                <div class="row align-items-center gy-3 footer_bottom_row">
+                    <div class="col-12 col-md-5 footer_bottom_col footer_copy_col">
+                        <p class="footer_copyright_text" data-i18n="footer_copyright">
+                            &copy; 2026 Service Equipment Co. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4 footer_bottom_col text-md-center footer_legal_col">
+                        <div class="footer_bottom_legal_wrap">
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_privacy">Privacy Policy</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_terms">Terms & Conditions</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_pdpl">PDPL</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 footer_bottom_col text-md-end footer_lang_col">
+                        <button type="button" class="footer_lang_btn" id="footerLangBtn" data-i18n="footer_lang_label">
+                            EN | العربية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal Component -->
+    <div class="modal fade modal_custom" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal_content_custom">
+                <div class="modal-header modal_header_custom border-0">
+                    <h5 class="modal-title" id="searchModalLabel" data-i18n="search_aria">Search</h5>
+                    <button type="button" class="btn_close_custom" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <div class="modal-body modal_body_custom">
+                    <form class="search_form" onsubmit="event.preventDefault();">
+                        <div class="search_input_wrap">
+                            <i class="bi bi-search search_form_icon"></i>
+                            <input type="search" class="search_input_field"
+                                placeholder="Search products, equipment, solutions..." aria-label="Search site content">
+                            <button type="submit" class="search_submit_btn">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back_to_top_btn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.2.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+        </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Language Translation Script -->
+    <script src="assets/js/language.js"></script>
+
+    <!-- Custom Main Script -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

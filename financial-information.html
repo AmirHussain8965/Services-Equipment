@@ -1,0 +1,996 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <!-- Character Set & Viewport -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title data-i18n="fin_page_title">Financial Information | Service Equipment Co.</title>
+    <meta name="description"
+        content="Access SEC's statements, financial results and performance indicators in one clear, consistent reporting center.">
+    <meta name="keywords"
+        content="Financial Information, SEC financial results, interim statements, audited financial statements, investor relations Saudi Arabia">
+    <meta name="author" content="Service Equipment Co.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:title" content="Financial Information | Service Equipment Co.">
+    <meta property="og:description"
+        content="Access SEC's statements, financial results and performance indicators in one clear, consistent reporting center.">
+    <meta property="og:image" content="assets/imgs/hero-bg.jpg">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Financial Information | Service Equipment Co.">
+    <meta name="twitter:description"
+        content="Access SEC's statements, financial results and performance indicators in one clear, consistent reporting center.">
+    <meta name="twitter:image" content="assets/imgs/hero-bg.jpg">
+
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/imgs/Favicon.svg" type="image/svg+xml">
+
+    <!-- Bootstrap 5.2.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <!-- ==========================================================================
+       Header Navigation Bar
+       ========================================================================== -->
+    <header class="header_section" id="header_section" data-aos="fade-down" data-aos-duration="800">
+        <div class="container header_container">
+            <div class="header_inner_row">
+
+                <!-- Brand Logo (Left in LTR / Right in RTL) -->
+                <div class="brand_col">
+                    <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                        <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                            alt="Service Equipment Co. Logo" class="brand_logo_img">
+                    </a>
+                </div>
+
+                <!-- Center Floating Navigation Island -->
+                <div class="nav_island_wrapper d-none d-lg-flex">
+                    <nav class="nav_island" aria-label="Main Navigation">
+                        <ul class="nav_menu_list">
+                            <li class="nav_menu_item">
+                                <a href="index.html" class="nav_menu_link" data-i18n="nav_home">Home</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="about.html" class="nav_menu_link" data-i18n="nav_about">About</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="products.html" class="nav_menu_link" data-i18n="nav_products">Products</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="services.html" class="nav_menu_link" data-i18n="nav_services">Services</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="clients.html" class="nav_menu_link" data-i18n="nav_clients">Clients</a>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="brands.html" class="nav_menu_link" data-i18n="nav_brands">Brands</a>
+                            </li>
+                            <li class="nav_menu_item nav_dropdown_item">
+                                <a href="investor-relations.html" class="nav_menu_link active nav_dropdown_toggle"><span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i></a>
+                                <ul class="nav_dropdown_menu">
+                                    <li><a href="investor-relations.html" class="nav_dropdown_link" data-i18n="nav_investors">Investor Relations</a></li>
+                                    <li><a href="company-overview.html" class="nav_dropdown_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                                    <li><a href="financial-information.html" class="nav_dropdown_link active" data-i18n="nav_ir_financials">Financial Information</a></li>
+                                    <li><a href="corporate-governance.html" class="nav_dropdown_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav_menu_item">
+                                <a href="index.html#contact" class="nav_menu_link" data-i18n="nav_contact">Contact</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+
+                <!-- Right Action Buttons (Search & Dual Language Switcher) -->
+                <div class="actions_col">
+                    <!-- Search Trigger Button -->
+                    <button type="button" class="action_btn_icon" id="searchTriggerBtn" aria-label="Search"
+                        data-i18n-attr="aria-label:search_aria" data-bs-toggle="modal" data-bs-target="#searchModal">
+                        <i class="bi bi-search"></i>
+                    </button>
+
+                    <!-- Language Switcher Button -->
+                    <button type="button" class="action_btn_pill" id="langToggleBtn" aria-label="Change Language">
+                        <i class="bi bi-globe"></i>
+                        <span class="lang_switch_text" data-i18n="lang_code">EN</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggler (Hamburger) -->
+                    <button class="navbar_toggler_btn d-lg-none" type="button" data-bs-toggle="offcanvas"
+                        data-bs-target="#mobileNavOffcanvas" aria-controls="mobileNavOffcanvas"
+                        aria-label="Toggle navigation">
+                        <i class="bi bi-list"></i>
+                    </button>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Offcanvas Menu (Clean Slide-in Navigation for Smartphones & Tablets) -->
+    <div class="offcanvas offcanvas_custom offcanvas-start" tabindex="-1" id="mobileNavOffcanvas"
+        aria-labelledby="mobileNavLabel">
+        <div class="offcanvas-header mobile_nav_header">
+            <a href="index.html" class="brand_link" aria-label="Service Equipment Co. Home">
+                <img src="assets/imgs/Logo.png" onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                    alt="Service Equipment Co. Logo" class="brand_logo_img">
+            </a>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"
+                aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body mobile_nav_body">
+            <ul class="mobile_nav_list">
+                <li class="mobile_nav_item">
+                    <a href="index.html" class="mobile_nav_link" data-i18n="nav_home">Home</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="about.html" class="mobile_nav_link" data-i18n="nav_about">About</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="products.html" class="mobile_nav_link" data-i18n="nav_products">Products</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="services.html" class="mobile_nav_link" data-i18n="nav_services">Services</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="clients.html" class="mobile_nav_link" data-i18n="nav_clients">Clients</a>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="brands.html" class="mobile_nav_link" data-i18n="nav_brands">Brands</a>
+                </li>
+                <li class="mobile_nav_item mobile_dropdown_item">
+                    <a href="javascript:void(0)" class="mobile_nav_link mobile_dropdown_toggle d-flex justify-content-between align-items-center active" data-bs-toggle="collapse" data-bs-target="#mobileIrMenu" aria-expanded="true">
+                        <span data-i18n="nav_investors">Investor Relations</span> <i class="bi bi-chevron-down"></i>
+                    </a>
+                    <div class="collapse show" id="mobileIrMenu">
+                        <ul class="mobile_sub_list">
+                            <li><a href="investor-relations.html" class="mobile_sub_link" data-i18n="nav_investors">Investor Relations</a></li>
+                            <li><a href="company-overview.html" class="mobile_sub_link" data-i18n="nav_ir_overview">Company Overview</a></li>
+                            <li><a href="financial-information.html" class="mobile_sub_link active" data-i18n="nav_ir_financials">Financial Information</a></li>
+                            <li><a href="corporate-governance.html" class="mobile_sub_link" data-i18n="nav_ir_governance">Corporate Governance</a></li>
+                        </ul>
+                    </div>
+                </li>
+                <li class="mobile_nav_item">
+                    <a href="index.html#contact" class="mobile_nav_link" data-i18n="nav_contact">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+       1. Hero Section: Financial Information
+       ========================================================================== -->
+    <div class="heroside_padding">
+        <section class="fin_hero_section" id="hero_section">
+            <div class="fin_hero_overlay"></div>
+            <div class="container">
+                <div class="fin_hero_container">
+                    <div class="row align-items-center">
+                        <div class="col-12 col-lg-8" data-aos="fade-right" data-aos-duration="1000">
+                            <!-- Pill Badge -->
+                            <div class="fin_hero_badge" data-i18n="fin_hero_badge">Financial Information</div>
+
+                            <!-- Main H1 Title -->
+                            <h1 class="fin_hero_title">
+                                <span data-i18n="fin_hero_title_p1">Financial</span> <span class="highlight_text"
+                                    data-i18n="fin_hero_title_highlight">Information</span>
+                            </h1>
+
+                            <!-- Description -->
+                            <p class="fin_hero_desc" data-i18n="fin_hero_desc">
+                                Access SEC's statements, financial results and performance indicators in one clear,
+                                consistent reporting center.
+                            </p>
+
+                            <!-- CTA Buttons -->
+                            <div class="fin_hero_btns">
+                                <a href="index.html#contact" class="btn_primary_custom" data-i18n="fin_hero_btn_quote">
+                                    REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                                </a>
+                                <a href="index.html#contact" class="btn_outline_custom"
+                                    data-i18n="fin_hero_btn_contact">
+                                    CONTACT US <i class="bi bi-arrow-right"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ==========================================================================
+       2. Financial Performance (Dashboard Cards)
+       ========================================================================== -->
+    <section class="fin_perf_section" id="performance">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="fin_perf_header" data-aos="fade-up" data-aos-duration="700">
+                <div class="fin_perf_badge_pill" data-i18n="fin_perf_badge">PERFORMANCE</div>
+                <h2 class="fin_perf_title">
+                    <span data-i18n="fin_perf_title_p1">Financial</span> <span class="highlight_text"
+                        data-i18n="fin_perf_title_highlight">Performance</span>
+                </h2>
+                <p class="fin_perf_desc" data-i18n="fin_perf_desc">
+                    Placeholder dashboard for key operating and financial measures. Figures shown for layout
+                    demonstration.
+                </p>
+            </div>
+
+            <!-- 4 Performance Cards Grid -->
+            <div class="row g-4">
+                <!-- Card 1: Revenue (Bar Chart) -->
+                <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="50">
+                    <div class="fin_perf_card">
+                        <div>
+                            <div class="fin_perf_card_header">
+                                <span class="fin_perf_card_label" data-i18n="fin_card1_label">Revenue</span>
+                                <span class="fin_perf_card_badge" data-i18n="fin_card1_badge">+12.4%</span>
+                            </div>
+                            <div class="fin_perf_card_value" data-i18n="fin_card1_val">SAR 684M</div>
+                        </div>
+                        <div class="fin_chart_box">
+                            <div class="fin_bars_wrapper" aria-hidden="true">
+                                <div class="fin_bar_col" style="height: 48%;"></div>
+                                <div class="fin_bar_col" style="height: 30%;"></div>
+                                <div class="fin_bar_col" style="height: 52%;"></div>
+                                <div class="fin_bar_col" style="height: 40%;"></div>
+                                <div class="fin_bar_col" style="height: 62%;"></div>
+                                <div class="fin_bar_col" style="height: 75%;"></div>
+                                <div class="fin_bar_col" style="height: 58%;"></div>
+                                <div class="fin_bar_col" style="height: 92%;"></div>
+                                <div class="fin_bar_col" style="height: 90%;"></div>
+                                <div class="fin_bar_col" style="height: 45%;"></div>
+                                <div class="fin_bar_col highlight" style="height: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: Gross Profit (Wave Chart) -->
+                <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="fin_perf_card">
+                        <div>
+                            <div class="fin_perf_card_header">
+                                <span class="fin_perf_card_label" data-i18n="fin_card2_label">Gross profit</span>
+                                <span class="fin_perf_card_badge" data-i18n="fin_card2_badge">+8.7%</span>
+                            </div>
+                            <div class="fin_perf_card_value" data-i18n="fin_card2_val">SAR 148M</div>
+                        </div>
+                        <div class="fin_chart_box">
+                            <svg class="fin_wave_svg" viewBox="0 0 240 60" preserveAspectRatio="none"
+                                aria-hidden="true">
+                                <path d="M 0 55 C 30 50, 45 35, 75 40 C 105 45, 120 25, 150 28 C 180 30, 200 12, 240 5"
+                                    fill="none" stroke="#00A3E0" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: EBITDA margin (Wave Chart) -->
+                <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="150">
+                    <div class="fin_perf_card">
+                        <div>
+                            <div class="fin_perf_card_header">
+                                <span class="fin_perf_card_label" data-i18n="fin_card3_label">EBITDA margin</span>
+                                <span class="fin_perf_card_badge" data-i18n="fin_card3_badge">+1.9 pts</span>
+                            </div>
+                            <div class="fin_perf_card_value" data-i18n="fin_card3_val">16.8%</div>
+                        </div>
+                        <div class="fin_chart_box">
+                            <svg class="fin_wave_svg" viewBox="0 0 240 60" preserveAspectRatio="none"
+                                aria-hidden="true">
+                                <path d="M 0 55 C 30 50, 45 35, 75 40 C 105 45, 120 25, 150 28 C 180 30, 200 12, 240 5"
+                                    fill="none" stroke="#00A3E0" stroke-width="2.5" stroke-linecap="round" />
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 4: Revenue (Bar Chart) -->
+                <div class="col-12 col-sm-6 col-xl-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="fin_perf_card">
+                        <div>
+                            <div class="fin_perf_card_header">
+                                <span class="fin_perf_card_label" data-i18n="fin_card4_label">Revenue</span>
+                                <span class="fin_perf_card_badge" data-i18n="fin_card4_badge">+12.4%</span>
+                            </div>
+                            <div class="fin_perf_card_value" data-i18n="fin_card4_val">SAR 684M</div>
+                        </div>
+                        <div class="fin_chart_box">
+                            <div class="fin_bars_wrapper" aria-hidden="true">
+                                <div class="fin_bar_col" style="height: 48%;"></div>
+                                <div class="fin_bar_col" style="height: 30%;"></div>
+                                <div class="fin_bar_col" style="height: 52%;"></div>
+                                <div class="fin_bar_col" style="height: 40%;"></div>
+                                <div class="fin_bar_col" style="height: 62%;"></div>
+                                <div class="fin_bar_col" style="height: 75%;"></div>
+                                <div class="fin_bar_col" style="height: 58%;"></div>
+                                <div class="fin_bar_col" style="height: 92%;"></div>
+                                <div class="fin_bar_col" style="height: 90%;"></div>
+                                <div class="fin_bar_col" style="height: 45%;"></div>
+                                <div class="fin_bar_col highlight" style="height: 80%;"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       3. Financial Results Section (Presentations Downloads)
+       ========================================================================== -->
+    <section class="fin_results_section" id="results">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="fin_perf_header" data-aos="fade-up" data-aos-duration="700">
+                <div class="fin_perf_badge_pill" data-i18n="fin_res_badge">RESULTS</div>
+                <h2 class="fin_perf_title">
+                    <span data-i18n="fin_res_title_p1">Financial</span> <span class="highlight_text"
+                        data-i18n="fin_res_title_highlight">Results</span>
+                </h2>
+                <p class="fin_perf_desc" data-i18n="fin_res_desc">
+                    Management presentations and key results for each reporting period.
+                </p>
+            </div>
+
+            <!-- Two Column Document Containers (H1 and H2) -->
+            <div class="row g-4">
+                <!-- Column 1: H1 -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="fin_docs_container">
+                        <div class="fin_docs_header">
+                            <h3 class="fin_docs_title" data-i18n="fin_col_h1">H1</h3>
+                            <span class="fin_docs_meta" data-i18n="fin_files_count">3 FILES · PDF</span>
+                        </div>
+
+                        <!-- Row 1 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_res_h1_2026_title">H1 2026 Financial Results
+                                    Presentation</div>
+                                <p class="fin_doc_sub" data-i18n="fin_res_h1_2026_meta">H1 2026 · PDF · 2.1 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 2 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_res_h1_2025_title">H1 2025 Financial Results
+                                    Presentation</div>
+                                <p class="fin_doc_sub" data-i18n="fin_res_h1_2025_meta">H1 2025 · PDF · 2.9 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 3 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_res_h1_2024_title">H1 2024 Financial Results
+                                    Presentation</div>
+                                <p class="fin_doc_sub" data-i18n="fin_res_h1_2024_meta">H1 2024 · PDF · 3.7 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: H2 -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="fin_docs_container">
+                        <div class="fin_docs_header">
+                            <h3 class="fin_docs_title" data-i18n="fin_col_h2">H2</h3>
+                            <span class="fin_docs_meta" data-i18n="fin_files_count">3 FILES · PDF</span>
+                        </div>
+
+                        <!-- Row 1 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_res_h2_2025_title">H2 2025 Financial Results
+                                    Presentation</div>
+                                <p class="fin_doc_sub" data-i18n="fin_res_h2_2025_meta">H2 2026 · PDF · 2.1 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 2 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_res_h2_2024_title">H2 2024 Financial Results
+                                    Presentation</div>
+                                <p class="fin_doc_sub" data-i18n="fin_res_h2_2024_meta">H2 2025 · PDF · 2.9 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 3 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_res_h2_2023_title">H2 2023 Financial Results
+                                    Presentation</div>
+                                <p class="fin_doc_sub" data-i18n="fin_res_h2_2023_meta">H2 2024 · PDF · 3.7 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       4. Financial Statements Section (Interim & Audited)
+       ========================================================================== -->
+    <section class="fin_stmts_section" id="statements">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="fin_perf_header" data-aos="fade-up" data-aos-duration="700">
+                <div class="fin_perf_badge_pill" data-i18n="fin_stmt_badge">REPORTING</div>
+                <h2 class="fin_perf_title">
+                    <span data-i18n="fin_stmt_title_p1">Financial</span> <span class="highlight_text"
+                        data-i18n="fin_stmt_title_highlight">Statements</span>
+                </h2>
+                <p class="fin_perf_desc" data-i18n="fin_stmt_desc">
+                    Interim and audited statements organized by half-year reporting period.
+                </p>
+            </div>
+
+            <!-- Two Column Document Containers (H1 and H2) -->
+            <div class="row g-4">
+                <!-- Column 1: H1 -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="fin_docs_container">
+                        <div class="fin_docs_header">
+                            <h3 class="fin_docs_title" data-i18n="fin_col_h1">H1</h3>
+                            <span class="fin_docs_meta" data-i18n="fin_files_count">3 FILES · PDF</span>
+                        </div>
+
+                        <!-- Row 1 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_stmt_h1_2026_title">H1 2026 Interim Financial
+                                    Statements</div>
+                                <p class="fin_doc_sub" data-i18n="fin_stmt_h1_2026_meta">H1 2026 · PDF · 2.1 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 2 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_stmt_h1_2025_title">H1 2025 Interim Financial
+                                    Statements</div>
+                                <p class="fin_doc_sub" data-i18n="fin_stmt_h1_2025_meta">H1 2025 · PDF · 2.9 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 3 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_stmt_h1_2024_title">H1 2024 Interim Financial
+                                    Statements</div>
+                                <p class="fin_doc_sub" data-i18n="fin_stmt_h1_2024_meta">H1 2024 · PDF · 3.7 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Column 2: H2 -->
+                <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="fin_docs_container">
+                        <div class="fin_docs_header">
+                            <h3 class="fin_docs_title" data-i18n="fin_col_h2">H2</h3>
+                            <span class="fin_docs_meta" data-i18n="fin_files_count">3 FILES · PDF</span>
+                        </div>
+
+                        <!-- Row 1 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_stmt_h2_2025_title">H2 2025 Audited Financial
+                                    Statements</div>
+                                <p class="fin_doc_sub" data-i18n="fin_stmt_h2_2025_meta">H2 2026 · PDF · 2.1 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 2 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_stmt_h2_2024_title">H2 2024 Audited Financial
+                                    Statements</div>
+                                <p class="fin_doc_sub" data-i18n="fin_stmt_h2_2024_meta">H2 2025 · PDF · 2.9 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+
+                        <!-- Row 3 -->
+                        <div class="fin_doc_row">
+                            <div class="fin_doc_icon">
+                                <i class="bi bi-box-arrow-up"></i>
+                            </div>
+                            <div class="fin_doc_info">
+                                <div class="fin_doc_name" data-i18n="fin_stmt_h2_2023_title">H2 2023 Audited Financial
+                                    Statements</div>
+                                <p class="fin_doc_sub" data-i18n="fin_stmt_h2_2023_meta">H2 2024 · PDF · 3.7 MB</p>
+                            </div>
+                            <a href="#" class="fin_doc_btn" data-i18n="fin_btn_download" download>
+                                Download <i class="bi bi-download"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       5. LET'S WORK TOGETHER (CTA Section)
+       ========================================================================== -->
+    <section class="cta_work_section" id="contact_cta">
+        <div class="cta_bg_overlay"></div>
+        <div class="container cta_container">
+            <div class="row justify-content-center text-center">
+                <div class="col-12 col-lg-8 cta_content_col" data-aos="fade-up" data-aos-duration="850">
+                    <!-- Tagline -->
+                    <span class="cta_tagline" data-i18n="cta_tagline">LET'S WORK TOGETHER</span>
+
+                    <!-- Main Heading -->
+                    <h2 class="cta_main_title" data-i18n="cta_title">
+                        Ready to Find the<br><span class="highlight_text">Right Solution?</span>
+                    </h2>
+
+                    <!-- Subtitle Paragraph -->
+                    <p class="cta_sub_desc" data-i18n="cta_desc">
+                        Talk to our team about your equipment, service or project requirements.
+                    </p>
+
+                    <!-- CTA Button Group -->
+                    <div class="cta_buttons_wrap d-flex justify-content-center align-items-center flex-wrap gap-3">
+                        <a href="index.html#contact" class="btn_cta_primary" data-i18n="cta_btn_quote">
+                            REQUEST A QUOTE <i class="bi bi-arrow-right"></i>
+                        </a>
+                        <a href="index.html#contact" class="btn_cta_secondary" data-i18n="cta_btn_contact">
+                            CONTACT US <i class="bi bi-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================================================
+       6. Standard Footer Across All Pages
+       ========================================================================== -->
+    <footer class="footer_section" id="contact">
+        <!-- Tier 1: Main Navigation & Links Grid -->
+        <div class="footer_links_tier">
+            <div class="container footer_container">
+                <div class="row g-4 g-lg-5 footer_links_row">
+                    <!-- Column 1: Main Pages -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="50">
+                        <h4 class="footer_col_title" data-i18n="footer_col_main">MAIN PAGES</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="index.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_home">Home</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="about.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_about">About Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="services.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_services">Services</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="products.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_products">Products</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#projects" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_projects">Projects</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="clients.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_clients">Our Clients</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="brands.html" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_brands">Brands</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="index.html#contact" class="footer_link">
+                                    <span class="footer_link_text" data-i18n="footer_link_contact">Contact Us</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Column 2: Investor Relations & Corporate -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="100">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_investors">INVESTOR RELATIONS</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_investors">Investor Relations</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="company-overview.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_overview">Company Overview</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="financial-information.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_financial">Financial Information</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="corporate-governance.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="nav_ir_governance">Corporate Governance</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="investor-relations.html#announcements" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_tadawul">Tadawul Announcements</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_corporate">CORPORATE</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_careers">Careers</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_news">News</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_blog">Blog</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 3: Equipment & Technical Links -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="150">
+                        <div class="footer_group">
+                            <h4 class="footer_col_title" data-i18n="footer_col_resources">RESOURCES</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="product-listing.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_prod_search">Product
+                                            Search</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_quote">Request a
+                                            Quote</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_catalogues">Download
+                                            Catalogues</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="products.html" class="footer_link">
+                                        <span class="footer_link_text"
+                                            data-i18n="footer_link_datasheets">Datasheets</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="footer_group footer_subgroup">
+                            <h4 class="footer_col_title" data-i18n="footer_col_legal">LEGAL</h4>
+                            <ul class="footer_links_list">
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_privacy">Privacy & PDPL
+                                            Policy</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                                <li class="footer_link_item">
+                                    <a href="index.html#contact" class="footer_link">
+                                        <span class="footer_link_text" data-i18n="footer_link_terms">Terms &
+                                            Conditions</span>
+                                        <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Column 4: Contact -->
+                    <div class="col-12 col-sm-6 col-lg-3 footer_col" data-aos="fade-up" data-aos-delay="200">
+                        <h4 class="footer_col_title" data-i18n="footer_col_contact">CONTACT</h4>
+                        <ul class="footer_links_list">
+                            <li class="footer_link_item">
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_email">info@serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                            <li class="footer_link_item">
+                                <a href="https://serviceequipment.com.sa" target="_blank" rel="noopener"
+                                    class="footer_link footer_contact_link">
+                                    <span class="footer_link_text"
+                                        data-i18n="footer_website">serviceequipment.com.sa</span>
+                                    <i class="bi bi-arrow-right footer_link_arrow"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 2: Blue Information Bar -->
+        <div class="footer_info_tier">
+            <div class="container footer_info_container">
+                <div class="row align-items-center gy-4 footer_info_row">
+                    <!-- Brand summary (Left) -->
+                    <div class="col-12 col-lg-4 footer_brand_summary_col">
+                        <div class="footer_brand_logo_wrap mb-2">
+                            <img src="assets/imgs/Logo.png"
+                                onerror="this.onerror=null; this.src='assets/imgs/logo.png';"
+                                alt="Service Equipment Co." class="footer_logo_img">
+                        </div>
+                        <p class="footer_brand_desc" data-i18n="footer_brand_desc">
+                            Advanced equipment, integrated solutions and reliable support for businesses across Saudi
+                            Arabia.
+                        </p>
+                    </div>
+
+                    <!-- Metadata Grid (Right) -->
+                    <div class="col-12 col-lg-8 footer_meta_grid_col">
+                        <div class="row g-3 g-md-0 footer_meta_row">
+                            <!-- Info 1: Contact -->
+                            <div class="col-12 col-md-3 footer_meta_item">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_contact">CONTACT</h5>
+                                <a href="mailto:info@serviceequipment.com.sa" class="footer_meta_link"
+                                    data-i18n="footer_email">
+                                    info@serviceequipment.com.sa
+                                </a>
+                            </div>
+
+                            <!-- Info 2: Head Office -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_office">HEAD OFFICE</h5>
+                                <p class="footer_meta_text" data-i18n="footer_office_address">
+                                    Jeddah, Al Sulaymaniyah, King Abdullah Road
+                                </p>
+                            </div>
+
+                            <!-- Info 3: Locations -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_locations">LOCATIONS</h5>
+                                <ul class="footer_locations_list">
+                                    <li data-i18n="footer_loc_jeddah">&bull; Jeddah</li>
+                                    <li data-i18n="footer_loc_dammam">&bull; Dammam</li>
+                                    <li data-i18n="footer_loc_riyadh">&bull; Riyadh</li>
+                                </ul>
+                            </div>
+
+                            <!-- Info 4: Working Hours -->
+                            <div class="col-12 col-md-3 footer_meta_item footer_meta_bordered">
+                                <h5 class="footer_meta_title" data-i18n="footer_info_hours">WORKING HOURS</h5>
+                                <p class="footer_meta_text" data-i18n="footer_hours_val">
+                                    Sun-Thu: 8:00am-5:00pm
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tier 3: Bottom Copyright & Legal Bar -->
+        <div class="footer_bottom_tier">
+            <div class="container footer_bottom_container">
+                <div class="row align-items-center gy-3 footer_bottom_row">
+                    <div class="col-12 col-md-5 footer_bottom_col footer_copy_col">
+                        <p class="footer_copyright_text" data-i18n="footer_copyright">
+                            &copy; 2026 Service Equipment Co. All Rights Reserved.
+                        </p>
+                    </div>
+                    <div class="col-12 col-md-4 footer_bottom_col text-md-center footer_legal_col">
+                        <div class="footer_bottom_legal_wrap">
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_privacy">Privacy Policy</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_terms">Terms & Conditions</a>
+                            <span class="footer_legal_sep">&middot;</span>
+                            <a href="index.html#contact" class="footer_bottom_link"
+                                data-i18n="footer_bottom_pdpl">PDPL</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-3 footer_bottom_col text-md-end footer_lang_col">
+                        <button type="button" class="footer_lang_btn" id="footerLangBtn" data-i18n="footer_lang_label">
+                            EN | العربية
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal Component -->
+    <div class="modal fade modal_custom" id="searchModal" tabindex="-1" aria-labelledby="searchModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content modal_content_custom">
+                <div class="modal-header modal_header_custom border-0">
+                    <h5 class="modal-title" id="searchModalLabel" data-i18n="search_aria">Search</h5>
+                    <button type="button" class="btn_close_custom" data-bs-dismiss="modal" aria-label="Close">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                </div>
+                <div class="modal-body modal_body_custom">
+                    <form class="search_form" onsubmit="event.preventDefault();">
+                        <div class="search_input_wrap">
+                            <i class="bi bi-search search_form_icon"></i>
+                            <input type="search" class="search_input_field"
+                                placeholder="Search products, equipment, solutions..." aria-label="Search site content">
+                            <button type="submit" class="search_submit_btn">
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back_to_top_btn" aria-label="Back to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Bootstrap 5.2.3 Bundle JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4" crossorigin="anonymous">
+        </script>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Language Translation Script -->
+    <script src="assets/js/language.js"></script>
+
+    <!-- Custom Main Script -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>
